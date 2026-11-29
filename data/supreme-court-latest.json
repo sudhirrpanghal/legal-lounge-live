@@ -1,10 +1,34 @@
 {
   "source_name": "Supreme Court of India",
   "source_url": "https://www.sci.gov.in/",
-  "fetched_at_utc": "2026-11-28T10:29:24.747698+00:00",
+  "fetched_at_utc": "2026-11-29T10:26:38.096027+00:00",
   "count": 100,
   "notice": "Unofficial index of links collected from publicly visible pages. Verify the original court record. This is not an official Supreme Court publication.",
   "items": [
+    {
+      "type": "judgment",
+      "title": "CGST AND CENTRAL EXCISE VS. M/S INDORE TREASURE MARKET CITY PVT LTD - C.A. No. 14942/2026 - Diary Number 55662 / 2024 - 28-Nov-2026 (Uploaded On 28-11-2026 17:18:17)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=556622024&type=j&order_date=2026-11-28&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "judgment",
+      "title": "THE EXECUTIVE ENGINEER AND ADMINISTRATIVE OFFICER VS. KOTTAISAMY - C.A. No. 2521-2523/2026 - Diary Number 38319 / 2019 - 28-Nov-2026 (Uploaded On 28-11-2026 17:17:10)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=383192019&type=j&order_date=2026-11-28&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "judgment",
+      "title": "SHEOPUJAN SINGH @ S.P. SINGH VS. UNION OF INDIA - W.P.(C) No. 405/2025 - Diary Number 48577 / 2024 - 28-Nov-2026 (Uploaded On 28-11-2026 16:48:41)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=485772024&type=j&order_date=2026-11-28&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "judgment",
+      "title": "TRANSMISSION CORPORATION OF ANDHRA PRADESH LIMITED REPRESENTED BY ITS DIRECTOR, VS. JALADI SITA RAMA KOTESWARA RAO - C.A. No. 8998-9000/2026 - Diary Number 17084 / 2019 - 27-Nov-2026 (Uploaded On 28-11-2026 17:44:41)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=170842019&type=j&order_date=2026-11-27&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
     {
       "type": "judgment",
       "title": "ASST. GENERAL MANAGER VS. S. LOGANATHAN - C.A. No. 14920/2026 - Diary Number 66958 / 2025 - 27-Nov-2026 (Uploaded On 27-11-2026 18:48:42)",
@@ -129,6 +153,12 @@
       "type": "judgment",
       "title": "SUBODH AGARWAL VS. STATE OF RAJASTHAN - Crl.A. No. 5568/2026 - Diary Number 61087 / 2026 - 25-Nov-2026 (Uploaded On 25-11-2026 17:00:48)",
       "url": "https://www.sci.gov.in/view-pdf/?diary_no=610872026&type=j&order_date=2026-11-25&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "order",
+      "title": "HOCKEY INDIA VS. HOCKEY ASSOCIATION OF ODISHA - C.A. No. 14953-14955/2026 - Diary Number 73298 / 2026 - 28-Nov-2026 (Uploaded On 29-11-2026 14:39:23)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=732982026&type=o&order_date=2026-11-28&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
@@ -573,36 +603,6 @@
       "type": "judgment",
       "title": "THE MUPPATHADAM SERVICE CO OPERATIVE BANK LTD VS. THE STATE CHIEF INFORMATION COMMISSIONER - C.A. No. 13906/2026 - Diary Number 20522 / 2025 - 26-Oct-2026 (Uploaded On 26-10-2026 14:15:11)",
       "url": "https://www.sci.gov.in/view-pdf/?diary_no=205222025&type=j&order_date=2026-10-26&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "THE A.P. STATE WAKF BOARD, (NOW TELANGANA STATE WAKF BOARD) VS. SYED MASOOD AHMED - C.A. No. 2804/2024 - Diary Number 31171 / 2022 - 26-Oct-2026 (Uploaded On 26-10-2026 14:14:14)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=311712022&type=j&order_date=2026-10-26&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "N.ARASAPPA VS. STATE OF KARNATAKA . - C.A. No. 13744-13747/2015 - Diary Number 30885 / 2012 - 26-Oct-2026 (Uploaded On 26-10-2026 14:12:57)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=308852012&type=j&order_date=2026-10-26&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "ARUN @DEEPAK VS. STATE OF U.P - SLP(Crl) No. 4859/2026 - Diary Number 13354 / 2026 - 26-Oct-2026 (Uploaded On 26-10-2026 14:12:03)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=133542026&type=j&order_date=2026-10-26&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "TEJARAM VS. STATE OF RAJASTHAN - Crl.A. No. 4988/2026 - Diary Number 38471 / 2025 - 16-Oct-2026 (Uploaded On 16-10-2026 18:19:02)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=384712025&type=j&order_date=2026-10-16&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "S. GURURAJ VS. THE ADDITIONAL CHIEF SECRETARY/ COMMISSIONER OF LAND ADMINISTRATION - C.A. No. 13629/2026 - Diary Number 12826 / 2025 - 16-Oct-2026 (Uploaded On 16-10-2026 18:16:58)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=128262025&type=j&order_date=2026-10-16&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     }
   ]
