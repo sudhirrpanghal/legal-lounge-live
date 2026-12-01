@@ -156,6 +156,14 @@
       ? '<a class="button button-gold" href="' + esc(link) + '"' + newTab(link) + '>View event <span aria-hidden="true">↗</span></a>' : '';
   }
 
+  function readTimeLabel(text) {
+    var m = String(text || '').trim().match(/\S+/g);
+    var words = m ? m.length : 0;
+    if (!words) return '';
+    var mins = Math.max(1, Math.ceil(words / 220));
+    return mins + ' min read';
+  }
+
   function card(item) {
     if (isEvent(item)) return eventCard(item);
     var career = isCareer(item);
@@ -163,6 +171,10 @@
     if (career && organisationOf(item)) meta.push(organisationOf(item));
     if (!career && item.authorName) meta.push(item.authorName);
     if (!career && item.publishedAt) meta.push(formatDate(item.publishedAt));
+    if (!career) {
+      var rt = readTimeLabel(item.description);
+      if (rt) meta.push(rt);
+    }
 
     var chips = '';
     if (career) {
@@ -289,7 +301,10 @@
     var bits = [];
     if (!career && item.authorName) bits.push('By ' + item.authorName);
     if (item.publishedAt) bits.push('Published ' + formatDate(item.publishedAt));
-    part('meta').textContent = bits.join(' · ');
+    part('meta').innerHTML = bits.map(esc).join(' · ') +
+      (!career && readTimeLabel(item.description)
+        ? ' <span class="spotlight-badge badge-article read-time-pill" style="margin-left:8px;">⏱ ' + esc(readTimeLabel(item.description)) + '</span>'
+        : '');
 
     var facts = part('facts');
     if (career) {

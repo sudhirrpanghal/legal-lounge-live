@@ -1086,11 +1086,15 @@
 
 /* ── DARK MODE / MIDNIGHT NAVY THEME ── */
 html.dark-mode {
+  --navy: #e2e8f0;
+  --navy2: #cbd5e1;
+  --gold-dark: #dfc084;
   --paper: #0b1424;
   --cream: #111e33;
   --ink: #e2e8f0;
   --line: #20334d;
   --muted: #94a3b8;
+  --soft: #cbd5e1;
   color: #e2e8f0;
   background-color: #0b1424;
 }
@@ -1098,7 +1102,33 @@ html.dark-mode body {
   background-color: #0b1424;
   color: #e2e8f0;
 }
-html.dark-mode .site-header,
+html.dark-mode .site-header {
+  background: rgba(11, 20, 36, 0.96) !important;
+  border-color: #20334d !important;
+}
+html.dark-mode .site-header.is-scrolled {
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+html.dark-mode .main-nav.open {
+  background: #111e33 !important;
+  border-color: #20334d !important;
+}
+html.dark-mode .menu-toggle {
+  background: #172740 !important;
+  border-color: #273e5e !important;
+  color: #f1f5f9 !important;
+}
+html.dark-mode .nav-cta {
+  background: var(--gold) !important;
+  color: #101f35 !important;
+}
+html.dark-mode .nav-cta span {
+  color: #101f35 !important;
+}
+html.dark-mode .brand-mark {
+  background: #172740;
+  outline-color: var(--gold);
+}
 html.dark-mode .calc-card,
 html.dark-mode .flow-container,
 html.dark-mode .draft-display,
@@ -1109,27 +1139,465 @@ html.dark-mode .spotlight-dialog,
 html.dark-mode .quiz-panel,
 html.dark-mode .learn-card,
 html.dark-mode .article-card,
-html.dark-mode .case-note {
+html.dark-mode .case-note,
+html.dark-mode .case-preview,
+html.dark-mode .scenario,
+html.dark-mode .trust-grid > div,
+html.dark-mode .trust-grid > a,
+html.dark-mode .contact-grid > div,
+html.dark-mode .contact-form-card,
+html.dark-mode .team-card,
+html.dark-mode .related-grid a,
+html.dark-mode .subject-card,
+html.dark-mode .finder-wrap,
+html.dark-mode .finder-tile,
+html.dark-mode .flow-card,
+html.dark-mode .event,
+html.dark-mode .author-card,
+html.dark-mode .nl-form,
+html.dark-mode .sheet,
+html.dark-mode .saved-item,
+html.dark-mode .result,
+html.dark-mode .topic-grid > div,
+html.dark-mode .cite-form,
+html.dark-mode .submission-panel,
+html.dark-mode .contribute-guideline,
+html.dark-mode .editor-preview,
+html.dark-mode .sc-record-card,
+html.dark-mode .social-card,
+html.dark-mode .quick-strip,
+html.dark-mode .flashcard,
+html.dark-mode .cite-modal-dialog,
+html.dark-mode .admin-login-box,
+html.dark-mode .admin-compose,
+html.dark-mode .submission-card {
   background: #111e33 !important;
   border-color: #20334d !important;
   color: #e2e8f0 !important;
 }
+html.dark-mode .social-section {
+  background: #0e182b !important;
+  border-color: #20334d !important;
+}
+html.dark-mode .quick-nav a {
+  background: #172740 !important;
+  border-color: #273e5e !important;
+  color: #e2e8f0 !important;
+}
+html.dark-mode .quick-nav a.quick-primary {
+  background: var(--gold) !important;
+  border-color: var(--gold) !important;
+  color: #101f35 !important;
+}
 html.dark-mode .spotlight-input {
   color: #fff !important;
+}
+html.dark-mode .spotlight-footer,
+html.dark-mode .spotlight-esc {
+  background: #0e182b !important;
+  border-color: #20334d !important;
+  color: #cbd5e1 !important;
+}
+html.dark-mode .spotlight-footer kbd {
+  background: #172740 !important;
+  border-color: #2c4466 !important;
+  color: #f1f5f9 !important;
 }
 html.dark-mode .spotlight-item:hover,
 html.dark-mode .spotlight-item.selected,
 html.dark-mode .calc-result-box,
 html.dark-mode .pipeline-card,
 html.dark-mode .mock-palette,
-html.dark-mode .draft-paper {
+html.dark-mode .draft-paper,
+html.dark-mode .draft-notes,
+html.dark-mode .sidebar-box,
+html.dark-mode .article-note,
+html.dark-mode .journal-cta-card,
+html.dark-mode .contribute-confidentiality,
+html.dark-mode .g-key li,
+html.dark-mode .cite-box,
+html.dark-mode .finder-table tbody tr:nth-child(even) {
   background: #172740 !important;
   border-color: #273e5e !important;
   color: #e2e8f0 !important;
 }
-html.dark-mode h1, html.dark-mode h2, html.dark-mode h3, html.dark-mode h4,
-html.dark-mode .brand-word, html.dark-mode .pipeline-card h3 {
+html.dark-mode .finder-table th {
+  background: #192b47 !important;
+  color: #f8fafc !important;
+}
+html.dark-mode .finder-table td,
+html.dark-mode .finder-table td b {
+  color: #e2e8f0 !important;
+  border-color: #20334d !important;
+}
+html.dark-mode .finder-tile.active {
+  background: #172740 !important;
+  border-color: var(--gold) !important;
+}
+html.dark-mode .finder-tile-count {
+  background: #1e3250 !important;
   color: #f1f5f9 !important;
+}
+html.dark-mode .finder-tile.active .finder-tile-count {
+  background: var(--gold) !important;
+  color: #101f35 !important;
+}
+html.dark-mode h1, html.dark-mode h2, html.dark-mode h3, html.dark-mode h4,
+html.dark-mode .brand-word, html.dark-mode .pipeline-card h3,
+html.dark-mode .text-link, html.dark-mode .read-link,
+html.dark-mode .hero-note b, html.dark-mode .article-detail .article-body,
+html.dark-mode .page-content, html.dark-mode .glossary-list summary span,
+html.dark-mode .g-key li b, html.dark-mode .g-key li em,
+html.dark-mode .g-all li b, html.dark-mode .cite-line p,
+html.dark-mode .spotlight-item-title, html.dark-mode .draft-nav-btn,
+html.dark-mode .scenario-options button span, html.dark-mode .quiz-options button,
+html.dark-mode .admin-section-heading, html.dark-mode .admin-compose summary,
+html.dark-mode .admin-link, html.dark-mode .upload-title {
+  color: #f1f5f9 !important;
+}
+html.dark-mode .text-link span,
+html.dark-mode .read-link span,
+html.dark-mode .eyebrow,
+html.dark-mode .hero h1 em,
+html.dark-mode .section h2 em,
+html.dark-mode .case-section h2 em,
+html.dark-mode .decision-section h2 em,
+html.dark-mode .newsletter-section h2 em {
+  color: var(--gold) !important;
+}
+html.dark-mode p,
+html.dark-mode .hero-lede,
+html.dark-mode .hero-note,
+html.dark-mode .page-intro > p:not(.eyebrow),
+html.dark-mode .article-deck,
+html.dark-mode .article-content p,
+html.dark-mode .learn-card p,
+html.dark-mode .trust-grid p,
+html.dark-mode .case-row p,
+html.dark-mode .scenario > p,
+html.dark-mode .glossary-list details p,
+html.dark-mode .g-all li,
+html.dark-mode .flow-card p,
+html.dark-mode .result p,
+html.dark-mode .topic-grid p,
+html.dark-mode .submission-intro,
+html.dark-mode .contribute-copy > p,
+html.dark-mode .contribute-guideline p,
+html.dark-mode .team-info p,
+html.dark-mode .sidebar-box p,
+html.dark-mode .spotlight-item-desc,
+html.dark-mode .spotlight-hint,
+html.dark-mode .review-item,
+html.dark-mode .subject-card span {
+  color: #cbd5e1 !important;
+}
+html.dark-mode .submission-form label,
+html.dark-mode .form-group label,
+html.dark-mode .cite-form label,
+html.dark-mode .nl-form label,
+html.dark-mode .editor-form label,
+html.dark-mode .editor-field > label,
+html.dark-mode .admin-field label {
+  color: #e2e8f0 !important;
+}
+html.dark-mode input,
+html.dark-mode select,
+html.dark-mode textarea,
+html.dark-mode .search-box,
+html.dark-mode .search-pill-btn,
+html.dark-mode .filter,
+html.dark-mode .btn-action,
+html.dark-mode .editor-toolbar,
+html.dark-mode .editor-toolbar button,
+html.dark-mode .submission-form .upload-dropzone,
+html.dark-mode .quiz-options button:not(.correct):not(.incorrect):not(.selected-ans),
+html.dark-mode .scenario-options button:not(.correct):not(.incorrect):not(.selected) {
+  background: #172740 !important;
+  border-color: #2b4263 !important;
+  color: #f1f5f9 !important;
+}
+html.dark-mode .filter.active,
+html.dark-mode .filter:hover,
+html.dark-mode .draft-nav-btn.active {
+  background: var(--gold) !important;
+  border-color: var(--gold) !important;
+  color: #101f35 !important;
+}
+html.dark-mode .draft-nav-btn:hover:not(.active) {
+  background: #1d3150 !important;
+}
+html.dark-mode .button-gold {
+  background: var(--gold) !important;
+  color: #101f35 !important;
+}
+html.dark-mode .button-outline-dark {
+  border-color: var(--gold) !important;
+  color: #f1f5f9 !important;
+}
+html.dark-mode .button-outline-dark:hover {
+  background: var(--gold) !important;
+  color: #101f35 !important;
+}
+html.dark-mode .ticker {
+  background: #111e33 !important;
+  border-color: #20334d !important;
+}
+html.dark-mode .ticker-inner,
+html.dark-mode .ticker-inner a {
+  color: #cbd5e1 !important;
+}
+html.dark-mode .ticker-inner a:hover {
+  color: var(--gold) !important;
+}
+html.dark-mode .hero-art {
+  background: linear-gradient(145deg, #101e33, #0b1526) !important;
+  border-color: #273e5e !important;
+}
+html.dark-mode .art-grid {
+  background-image: linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
+}
+html.dark-mode .art-circle {
+  background: rgba(198, 165, 106, 0.1) !important;
+  border-color: rgba(198, 165, 106, 0.25) !important;
+}
+html.dark-mode .art-card {
+  background: #172740 !important;
+  border-color: #2b4263 !important;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45) !important;
+}
+html.dark-mode .art-card-bottom strong {
+  color: #f8fafc !important;
+}
+html.dark-mode .art-lines i {
+  background: #273e5e !important;
+}
+html.dark-mode .scale-stem,
+html.dark-mode .scale-arm,
+html.dark-mode .scale-left span,
+html.dark-mode .scale-right span,
+html.dark-mode .scale-base {
+  background: #e2e8f0 !important;
+}
+html.dark-mode .case-section,
+html.dark-mode .decision-section,
+html.dark-mode .newsletter-section {
+  background: #0d182b;
+  border-block: 1px solid #20334d;
+}
+html.dark-mode .read-time-pill {
+  background: rgba(198, 165, 106, 0.16) !important;
+  color: #f3d79e !important;
+  border-color: rgba(198, 165, 106, 0.4) !important;
+}
+
+/* ── HERO ART ANIMATIONS & POLISH ── */
+.hero-art {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 18px 42px rgba(16, 31, 53, 0.08);
+}
+.hero-art:hover {
+  box-shadow: 0 24px 52px rgba(16, 31, 53, 0.13);
+}
+.art-circle {
+  animation: llPulseOrb 7s ease-in-out infinite;
+}
+.art-card-top {
+  animation: llFloatTop 5.5s ease-in-out infinite;
+  border-top: 2px solid var(--gold);
+  z-index: 2;
+}
+.art-card-bottom {
+  animation: llFloatBottom 6s ease-in-out infinite;
+  border-left: 3px solid var(--gold);
+  z-index: 2;
+}
+.art-lines i {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+}
+.art-lines i::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(198, 165, 106, 0.45), transparent);
+  transform: translateX(-100%);
+  animation: llLineShimmer 3.6s ease-in-out infinite;
+}
+.art-lines i:nth-child(2)::after { animation-delay: 0.4s; }
+.art-lines i:nth-child(3)::after { animation-delay: 0.8s; }
+.scale-arm {
+  transform-origin: center center;
+  animation: llScaleSway 5s ease-in-out infinite;
+}
+.scale-left {
+  animation: llPanLeft 5s ease-in-out infinite;
+}
+.scale-right {
+  animation: llPanRight 5s ease-in-out infinite;
+}
+.art-stamp {
+  box-shadow: 0 10px 22px rgba(16, 31, 53, 0.22);
+  transition: transform 0.3s ease;
+}
+.hero-art:hover .art-stamp {
+  transform: scale(1.06) rotate(-2deg);
+}
+@keyframes llPulseOrb {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.045); }
+}
+@keyframes llFloatTop {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes llFloatBottom {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+}
+@keyframes llLineShimmer {
+  0% { transform: translateX(-100%); }
+  60%, 100% { transform: translateX(120%); }
+}
+@keyframes llScaleSway {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(2.5deg); }
+}
+@keyframes llPanLeft {
+  0%, 100% { transform: translateY(-3px); }
+  50% { transform: translateY(3px); }
+}
+@keyframes llPanRight {
+  0%, 100% { transform: translateY(3px); }
+  50% { transform: translateY(-3px); }
+}
+
+/* ── CLICKABLE TICKER MARQUEE ── */
+.ticker {
+  position: relative;
+}
+.ticker:hover .ticker-inner,
+.ticker:focus-within .ticker-inner {
+  animation-play-state: paused;
+}
+.ticker-inner {
+  display: flex;
+  align-items: center;
+  animation: scroll 46s linear infinite;
+}
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.ticker-inner a {
+  display: inline-flex;
+  align-items: center;
+  color: #4f5b6d;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 2px 4px;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+.ticker-inner a:hover,
+.ticker-inner a:focus-visible {
+  color: var(--navy);
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 4px;
+}
+
+/* ── READING TIME BADGE ── */
+.read-time-pill {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px !important;
+  border-radius: 999px !important;
+  background: #f5efe2 !important;
+  color: #7c5c26 !important;
+  border: 1px solid #e2d3b5 !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px !important;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+/* ── GLOBAL SCROLL COMPONENTS (PROGRESS BAR, SCROLL-TO-TOP, REVEAL) ── */
+.ll-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--gold-dark), var(--gold), #e5ca93);
+  z-index: 9999;
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+.site-header {
+  transition: box-shadow 0.25s ease, height 0.25s ease, background 0.25s ease;
+}
+.site-header.is-scrolled {
+  box-shadow: 0 10px 30px rgba(16, 31, 53, 0.09);
+}
+.ll-scroll-top {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold);
+  border: 1.5px solid var(--gold);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  z-index: 9997;
+  box-shadow: 0 8px 24px rgba(16, 31, 53, 0.25);
+  opacity: 0;
+  transform: translateY(14px) scale(0.92);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease, background 0.2s ease, color 0.2s ease;
+}
+.ll-scroll-top.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+.ll-scroll-top:hover {
+  background: var(--gold);
+  color: #101f35;
+  transform: translateY(-2px);
+}
+html.dark-mode .ll-scroll-top {
+  background: #172740;
+  color: var(--gold);
+}
+html.dark-mode .ll-scroll-top:hover {
+  background: var(--gold);
+  color: #101f35;
+}
+.ll-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.ll-reveal.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 700px) {
+  .ll-scroll-top {
+    bottom: 78px;
+    left: 16px;
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
 }
 
 /* ── FLOATING READER TOOLBAR ── */

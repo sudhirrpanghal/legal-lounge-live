@@ -396,21 +396,108 @@
 
 
 
-  // Automatically calculate estimated reading time for articles & guides
-  var articleBody = document.querySelector('.article-body, .page-content');
-  if (articleBody && !document.querySelector('.read-time-pill')) {
+  // Automatically calculate estimated reading time for all articles, blogs & guides
+  function attachReadingTimeBadge() {
+    var articleBody = document.querySelector('.article-body, .read-body, .page-content');
+    if (!articleBody) return;
     var text = (articleBody.textContent || '').trim();
     var wordList = text.match(/\S+/g);
-    if (wordList && wordList.length > 250) {
-      var mins = Math.max(1, Math.ceil(wordList.length / 220));
-      var intro = document.querySelector('.page-intro');
-      if (intro) {
-        var pill = document.createElement('span');
-        pill.className = 'spotlight-badge badge-article read-time-pill';
-        pill.style.display = 'inline-block';
-        pill.style.marginTop = '12px';
-        pill.innerHTML = '⏱ ' + mins + ' min read &bull; ' + wordList.length.toLocaleString() + ' words';
-        intro.appendChild(pill);
-      }
+    if (!wordList || wordList.length < 30) return;
+
+    var mins = Math.max(1, Math.ceil(wordList.length / 220));
+    var label = '⏱ ' + mins + ' min read • ' + wordList.length.toLocaleString() + ' words';
+    var existing = document.querySelector('.read-time-pill');
+    if (existing) {
+      existing.textContent = label;
+      return;
+    }
+
+    var pill = document.createElement('span');
+    pill.className = 'spotlight-badge badge-article read-time-pill';
+    pill.textContent = label;
+
+    var target = document.querySelector('.article-byline') ||
+                 document.querySelector('.read-meta') ||
+                 document.querySelector('.page-intro');
+    if (target) {
+      if (target.classList.contains('page-intro')) pill.style.marginTop = '12px';
+      target.appendChild(pill);
+    } else if (articleBody.parentNode) {
+      pill.style.marginBottom = '16px';
+      articleBody.parentNode.insertBefore(pill, articleBody);
     }
   }
+  attachReadingTimeBadge();
+
+  var readBodyNode = document.querySelector('[data-r="body"]');
+  if (readBodyNode && window.MutationObserver) {
+    var obs = new MutationObserver(function () { attachReadingTimeBadge(); });
+    obs.observe(readBodyNode, { childList: true, subtree: true });
+  }
+
+  // Global Professional Scrolling Components (all pages)
+  (function () {
+    // 1. Global top scroll progress bar
+    var progressBar = document.createElement('div');
+    progressBar.className = 'll-scroll-progress';
+    progressBar.id = 'llScrollProgress';
+    progressBar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(progressBar);
+
+    // 2. Floating Back-to-Top button
+    var topBtn = document.createElement('button');
+    topBtn.type = 'button';
+    topBtn.className = 'll-scroll-top';
+    topBtn.id = 'llScrollTopBtn';
+    topBtn.setAttribute('aria-label', 'Scroll back to top');
+    topBtn.title = 'Back to top';
+    topBtn.innerHTML = '↑';
+    document.body.appendChild(topBtn);
+
+    topBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    var header = document.querySelector('.site-header');
+    function onScroll() {
+      var scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+      var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      var pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      progressBar.style.width = pct + '%';
+
+      if (header) header.classList.toggle('is-scrolled', scrollTop > 20);
+      topBtn.classList.toggle('is-visible', scrollTop > 320);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // 3. Smooth scroll-reveal for cards & sections
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      var revealTargets = document.querySelectorAll(
+        '.article-card, .learn-card, .trust-grid > div, .trust-grid > a, ' +
+        '.case-note, .team-card, .board-card, .policy-section, .flow-card, ' +
+        '.calc-card, .social-card, .subject-card, .sc-record-card, .finder-tile'
+      );
+      if (revealTargets.length) {
+        var revealObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-revealed');
+              revealObs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+
+        revealTargets.forEach(function (el) {
+          var rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.95) {
+            el.classList.add('is-revealed');
+          } else {
+            el.classList.add('ll-reveal');
+            revealObs.observe(el);
+          }
+        });
+      }
+    }
+  })();
