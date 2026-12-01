@@ -370,7 +370,7 @@
 
 
 
-  // Automatically attach "Cite this Case" button to all 232 Landmark Judgments
+  // Automatically attach "Cite this Case" button + Estimated Reading Time to all 232 Landmark Judgments
   if (document.getElementById('caseList')) {
     var caseDetails = document.querySelectorAll('#caseList details');
     caseDetails.forEach(function (d) {
@@ -379,20 +379,52 @@
       var small = d.querySelector('summary small');
       var cit = small && small.textContent.includes('·') ? small.textContent.split('·')[1].trim() : '';
       var detailBox = d.querySelector('.case-detail');
-      if (detailBox && !detailBox.querySelector('.btn-cite-case')) {
-        var btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'btn-action btn-cite-case';
-        btn.style.marginTop = '16px';
-        btn.innerHTML = '<span>📜</span> Cite this Judgment (Bluebook / OSCOLA)';
-        btn.addEventListener('click', function (e) {
-          e.stopPropagation();
-          if (window.LLCite) window.LLCite(title, cit);
-        });
-        detailBox.appendChild(btn);
+      if (detailBox) {
+        if (!detailBox.querySelector('.read-time-pill')) {
+          var cWords = (detailBox.textContent || '').trim().match(/\S+/g);
+          var cCount = cWords ? cWords.length : 0;
+          if (cCount > 10) {
+            var cMins = Math.max(1, Math.ceil(cCount / 220));
+            var cPill = document.createElement('span');
+            cPill.className = 'spotlight-badge badge-article read-time-pill';
+            cPill.style.marginBottom = '12px';
+            cPill.textContent = '⏱ ' + cMins + ' min read • ' + cCount.toLocaleString() + ' words';
+            var courtEl = detailBox.querySelector('.case-court');
+            if (courtEl && courtEl.nextSibling) {
+              detailBox.insertBefore(cPill, courtEl.nextSibling);
+            } else {
+              detailBox.insertBefore(cPill, detailBox.firstChild);
+            }
+          }
+        }
+        if (!detailBox.querySelector('.btn-cite-case')) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn-action btn-cite-case';
+          btn.style.marginTop = '16px';
+          btn.innerHTML = '<span>📜</span> Cite this Judgment (Bluebook / OSCOLA)';
+          btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            if (window.LLCite) window.LLCite(title, cit);
+          });
+          detailBox.appendChild(btn);
+        }
       }
     });
   }
+
+  // Attach reading time pill to research paper cards if missing
+  document.querySelectorAll('.research-card').forEach(function (card) {
+    if (card.querySelector('.read-time-pill')) return;
+    var tag = card.querySelector('.tag');
+    if (tag) {
+      var rp = document.createElement('span');
+      rp.className = 'spotlight-badge badge-article read-time-pill';
+      rp.style.marginLeft = '8px';
+      rp.textContent = '⏱ FULL PAPER';
+      tag.appendChild(rp);
+    }
+  });
 
 
 
