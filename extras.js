@@ -152,6 +152,8 @@
   var activeIdx = -1;
   var cachedIndex = null;
 
+  var basePrefix = /\/bare-acts(\/|$)/i.test(window.location.pathname) ? '../' : '';
+
   function loadIndex(cb) {
     if (cachedIndex) { cb(cachedIndex); return; }
     if (window.SEARCH_INDEX && window.SEARCH_INDEX.length) {
@@ -161,7 +163,7 @@
     }
     // Dynamically fetch search-index.js
     var s = document.createElement('script');
-    s.src = 'search-index.js?v=20261127';
+    s.src = basePrefix + 'search-index.js?v=20261208';
     s.onload = function () {
       cachedIndex = window.SEARCH_INDEX || [];
       cb(cachedIndex);
@@ -193,7 +195,8 @@
     var html = '';
     hits.slice(0, 10).forEach(function (h, i) {
       var kClass = 'badge-' + (h.k || 'other').toLowerCase().replace(/\s+/g, '-');
-      html += '<a href="' + h.u + '" class="spotlight-item ' + (i === 0 ? 'selected' : '') + '" data-idx="' + i + '">' +
+      var targetUrl = /^(https?:|\/|\.\.|#)/i.test(h.u || '') ? h.u : (basePrefix + h.u);
+      html += '<a href="' + targetUrl + '" class="spotlight-item ' + (i === 0 ? 'selected' : '') + '" data-idx="' + i + '">' +
         '<div class="spotlight-item-head">' +
         '<span class="spotlight-badge ' + kClass + '">' + (h.k || 'LAW') + '</span>' +
         '<span class="spotlight-item-title">' + (h.t || '') + '</span>' +
@@ -273,10 +276,14 @@
   'use strict';
 
   // 1. Dark Mode / Theme Engine
-  var savedTheme = localStorage.getItem('ll_theme') || 'light';
-  if (savedTheme === 'dark') {
-    document.documentElement.classList.add('dark-mode');
+  var savedTheme = localStorage.getItem('ll_theme') || localStorage.getItem('ba_theme') || 'light';
+  function applyThemeState(isDark) {
+    document.documentElement.classList.toggle('dark-mode', isDark);
+    document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+    localStorage.setItem('ll_theme', isDark ? 'dark' : 'light');
+    localStorage.setItem('ba_theme', isDark ? 'dark' : 'light');
   }
+  applyThemeState(savedTheme === 'dark');
 
   // Inject Floating Reader Controls Toolbar on desktop & mobile
   var bar = document.createElement('div');
@@ -291,9 +298,19 @@
   var btnDark = document.getElementById('btnToggleDark');
   if (btnDark) {
     btnDark.addEventListener('click', function () {
-      var isDark = document.documentElement.classList.toggle('dark-mode');
-      localStorage.setItem('ll_theme', isDark ? 'dark' : 'light');
+      var isDark = !document.documentElement.classList.contains('dark-mode');
+      applyThemeState(isDark);
       btnDark.textContent = isDark ? '☀️' : '🌙';
+    });
+  }
+  var baThemeBtn = document.getElementById('theme');
+  if (baThemeBtn) {
+    baThemeBtn.addEventListener('click', function () {
+      setTimeout(function () {
+        var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        applyThemeState(isDark);
+        if (btnDark) btnDark.textContent = isDark ? '☀️' : '🌙';
+      }, 0);
     });
   }
 
@@ -364,7 +381,8 @@
 
   // 3. Register Service Worker (PWA offline caching)
   if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.hostname === 'localhost')) {
-    navigator.serviceWorker.register('sw.js').catch(function () {});
+    var swPath = /\/bare-acts(\/|$)/i.test(window.location.pathname) ? '../sw.js' : 'sw.js';
+    navigator.serviceWorker.register(swPath).catch(function () {});
   }
 })();
 
@@ -463,9 +481,128 @@
 
   var readBodyNode = document.querySelector('[data-r="body"]');
   if (readBodyNode && window.MutationObserver) {
-    var obs = new MutationObserver(function () { attachReadingTimeBadge(); });
+    var obs = new MutationObserver(function () {
+      attachReadingTimeBadge();
+      buildAutoToc();
+      injectSeoSchema();
+    });
     obs.observe(readBodyNode, { childList: true, subtree: true });
   }
+
+  // Auto-Generated "On This Page" Table of Contents
+  function buildAutoToc() {
+    var container = document.querySelector('.article-body, .read-body, .page-content');
+    if (!container) return;
+    var headings = Array.prototype.slice.call(container.querySelectorAll('h2, h3')).filter(function (h) {
+      return (h.textContent || '').trim().length > 0;
+    });
+    var existing = document.querySelector('.ll-toc');
+    if (existing) existing.parentNode.removeChild(existing);
+    if (headings.length < 2) return;
+
+    var usedIds = {};
+    var items = [];
+    headings.forEach(function (h, idx) {
+      if (!h.id) {
+        var slug = (h.textContent || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48) || ('section-' + (idx + 1));
+        var unique = slug;
+        var n = 2;
+        while (usedIds[unique] || document.getElementById(unique)) { unique = slug + '-' + (n++); }
+        h.id = unique;
+      }
+      usedIds[h.id] = true;
+      items.push({ id: h.id, text: h.textContent.trim(), sub: h.tagName === 'H3', el: h });
+    });
+
+    var toc = document.createElement('nav');
+    toc.className = 'll-toc';
+    toc.setAttribute('aria-label', 'On this page');
+    toc.innerHTML =
+      '<div class="ll-toc-head">' +
+        '<p class="ll-toc-title">ON THIS PAGE (' + items.length + ' SECTIONS)</p>' +
+        '<button type="button" class="ll-toc-toggle" aria-expanded="true">Hide</button>' +
+      '</div>' +
+      '<ol class="ll-toc-list"></ol>';
+
+    var list = toc.querySelector('.ll-toc-list');
+    items.forEach(function (it, i) {
+      var li = document.createElement('li');
+      if (it.sub) li.className = 'is-sub';
+      var a = document.createElement('a');
+      a.href = '#' + it.id;
+      a.textContent = it.text;
+      if (i === 0) a.className = 'is-active';
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+
+    var toggleBtn = toc.querySelector('.ll-toc-toggle');
+    toggleBtn.addEventListener('click', function () {
+      var collapsed = toc.classList.toggle('is-collapsed');
+      toggleBtn.textContent = collapsed ? 'Show' : 'Hide';
+      toggleBtn.setAttribute('aria-expanded', String(!collapsed));
+    });
+
+    container.parentNode.insertBefore(toc, container);
+
+    // Highlight active heading on scroll
+    var links = Array.prototype.slice.call(list.querySelectorAll('a'));
+    function updateActiveToc() {
+      var active = 0;
+      for (var i = 0; i < items.length; i++) {
+        if (items[i].el.getBoundingClientRect().top <= 145) active = i;
+      }
+      links.forEach(function (lnk, idx) { lnk.classList.toggle('is-active', idx === active); });
+    }
+    window.addEventListener('scroll', updateActiveToc, { passive: true });
+    updateActiveToc();
+  }
+  buildAutoToc();
+
+  // Dynamic Schema.org JSON-LD (BreadcrumbList + Article) for SEO
+  function injectSeoSchema() {
+    var existingDynamic = document.getElementById('llDynamicSchema');
+    if (existingDynamic) existingDynamic.parentNode.removeChild(existingDynamic);
+    if (document.querySelector('script[type="application/ld+json"]') && !document.querySelector('[data-live-reader]')) return;
+
+    var pageTitle = (document.title || 'Legal Lounge Live').split('|')[0].trim();
+    var descMeta = document.querySelector('meta[name="description"]');
+    var desc = descMeta ? descMeta.getAttribute('content') : '';
+    var canonical = document.querySelector('link[rel="canonical"]');
+    var pageUrl = canonical ? canonical.getAttribute('href') : window.location.href;
+
+    var graph = [{
+      '@type': 'BreadcrumbList',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://legallounge.live/' },
+        { '@type': 'ListItem', 'position': 2, 'name': pageTitle, 'item': pageUrl }
+      ]
+    }];
+
+    var articleEl = document.querySelector('.article-detail, [data-live-reader]');
+    if (articleEl) {
+      var h1 = articleEl.querySelector('h1');
+      var headline = h1 && h1.textContent.trim() && h1.textContent.trim() !== 'Loading…' ? h1.textContent.trim() : pageTitle;
+      graph.push({
+        '@type': 'Article',
+        'headline': headline,
+        'description': desc,
+        'url': pageUrl,
+        'publisher': {
+          '@type': 'Organization',
+          'name': 'Legal Lounge Live',
+          'url': 'https://legallounge.live/'
+        }
+      });
+    }
+
+    var ld = document.createElement('script');
+    ld.type = 'application/ld+json';
+    ld.id = 'llDynamicSchema';
+    ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
+    document.head.appendChild(ld);
+  }
+  injectSeoSchema();
 
   // Global Professional Scrolling Components (all pages)
   (function () {

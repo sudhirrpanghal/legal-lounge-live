@@ -159,3 +159,12 @@ main a,.lib-foot a,.lib-bar a{color:var(--navy-2)}
 
 /* room below the last section, so any section can be scrolled clear of the sticky bars */
 #act{padding-bottom:22vh}
+
+/* Unified root theme & Spotlight button alignment */
+.lib-in .search-pill-btn{margin-left:auto;white-space:nowrap}
+.lib-in .icon-btn{margin-left:0}
+@media (max-width:700px){.lib-in .search-pill-btn{display:none}.lib-in .icon-btn{margin-left:auto}}
+[data-theme="dark"]{--bg:#0b1424;--surface:#111e33;--ink:#e2e8f0;--muted:#94a3b8;--line:#20334d;--navy:#0b1424;--navy-2:#172740;--gold:#dfc084;--gold-bg:#c6a56a;--gold-soft:rgba(198,165,106,.16)}
+html.dark-mode .sec-head h3,html.dark-mode .card h3{color:#f1f5f9!important}
+html.dark-mode .p,html.dark-mode .preamble p{color:#cbd5e1!important}
+html.dark-mode .p-expl{color:#e2e8f0!important}
