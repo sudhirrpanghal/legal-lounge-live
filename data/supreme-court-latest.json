@@ -1,10 +1,28 @@
 {
   "source_name": "Supreme Court of India",
   "source_url": "https://www.sci.gov.in/",
-  "fetched_at_utc": "2026-12-08T13:15:52.283966+00:00",
+  "fetched_at_utc": "2026-12-09T14:55:23.223432+00:00",
   "count": 100,
   "notice": "Unofficial index of links collected from publicly visible pages. Verify the original court record. This is not an official Supreme Court publication.",
   "items": [
+    {
+      "type": "judgment",
+      "title": "PADMARAJU S.L VS. MANAGING DIRECTOR B.M.T.C. - C.A. No. 15466-15467/2026 - Diary Number 8573 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 19:01:20)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=85732026&type=j&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "judgment",
+      "title": "MUKESH MALHOTRA VS. RAMNIWAS RAWAT - C.A. No. 3385/2026 - Diary Number 14968 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 14:52:52)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=149682026&type=j&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "judgment",
+      "title": "SUGUNAN V. VS. THE STATE OF KERALA - C.A. No. 3150/2023 - Diary Number 16300 / 2019 - 08-Dec-2026 (Uploaded On 09-12-2026 17:07:19)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=163002019&type=j&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
     {
       "type": "judgment",
       "title": "M/S ACCELARATED FREEZE DRYING CO. LTD. VS. COMMISSIONER OF INCOME TAX - C.A. No. 7365/2012 - Diary Number 13347 / 2011 - 08-Dec-2026 (Uploaded On 08-12-2026 18:12:58)",
@@ -91,6 +109,12 @@
     },
     {
       "type": "judgment",
+      "title": "IN RE: RECENT RAPE INCIDENTS IN DELHI NCR VS. - SMW(Crl) No. 6/2026 - Diary Number 60487 / 2026 - 02-Dec-2026 (Uploaded On 09-12-2026 13:24:11)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=604872026&type=j&order_date=2026-12-02&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "judgment",
       "title": "M/S INDIAN OIL CORPORATION LIMITED VS. THE STATE OF KARNATAKA - C.A. No. 11435-11436/2011 - Diary Number 6623 / 2011 - 02-Dec-2026 (Uploaded On 02-12-2026 16:38:49)",
       "url": "https://www.sci.gov.in/view-pdf/?diary_no=66232011&type=j&order_date=2026-12-02&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
@@ -132,477 +156,453 @@
       "source": "https://www.sci.gov.in/"
     },
     {
-      "type": "judgment",
-      "title": "UNION TERRITORY OF JAMMU AND KASHMIR VS. SYED ISHFAQ HUSSAIN SHAH - Crl.A. No. 5681/2026 - Diary Number 20283 / 2026 - 30-Nov-2026 (Uploaded On 05-12-2026 11:15:49)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=202832026&type=j&order_date=2026-11-30&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "SHRIMANT VIKRAMSINGH/LAKSHMANSINGH RAJE JADHAV RAO VS. GULAB DIDALISHA FAKIR - C.A. No. 14985/2026 - Diary Number 28656 / 2026 - 30-Nov-2026 (Uploaded On 30-11-2026 17:50:03)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=286562026&type=j&order_date=2026-11-30&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "RAJ KUMAR VS. STATE OF PUNJAB - Crl.A. No. 5648/2026 - Diary Number 50942 / 2026 - 28-Nov-2026 (Uploaded On 08-12-2026 16:51:15)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=509422026&type=j&order_date=2026-11-28&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "CGST AND CENTRAL EXCISE VS. M/S INDORE TREASURE MARKET CITY PVT LTD - C.A. No. 14942/2026 - Diary Number 55662 / 2024 - 28-Nov-2026 (Uploaded On 28-11-2026 17:18:17)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=556622024&type=j&order_date=2026-11-28&from=latest_judgements_order",
+      "type": "order",
+      "title": "SUMAN DEVI VS. NIKESH KUMAR - CONMT.PET.(C) No. 598/2025 in C.A. No. 6932/2023 - Diary Number 39860 / 2025 - 08-Dec-2026 (Uploaded On 09-12-2026 19:05:10)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=398602025&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "JANAKIRAMAN VS. MANVIZHI - SLP(C) No. 22826-22827/2024 - Diary Number 36950 / 2024 - 04-Dec-2026 (Uploaded On 08-12-2026 18:36:09)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=369502024&type=o&order_date=2026-12-04&from=latest_judgements_order",
+      "title": "BHARAT JAROLI VS. DIVYA PRAKASH GOYAL - SLP(C) No. 7682/2021 - Diary Number 1231 / 2021 - 08-Dec-2026 (Uploaded On 09-12-2026 19:05:03)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=12312021&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "OIL AND NATURAL GAS CORPORATION LTD VS. RABARI JAYRAMBHAI RAMABHAI - SLP(C) No. 13673/2024 - Diary Number 27134 / 2024 - 08-Dec-2026 (Uploaded On 08-12-2026 18:34:15)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=271342024&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "PATHUMMA VS. MOHAMMEDKUTTY - - Diary Number 3279 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:04:56)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=32792026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "RAVI DEVELOPMENTS VS. MIRA BHAYANDER MUNICIPAL CORPORATION - SLP(C) No. 23251/2023 - Diary Number 41569 / 2023 - 08-Dec-2026 (Uploaded On 08-12-2026 18:32:45)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=415692023&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "S.SARASWATHI VS. T. NEEDHIMANI (DEAD) THROUGH LRS - SLP(C) No. 15440/2024 - Diary Number 16556 / 2024 - 08-Dec-2026 (Uploaded On 09-12-2026 19:04:49)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=165562024&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "S. KALIDASS (DEAD) THROUGH LR AND ANR. VS. COLLECTOR - SLP(C) No. 7478/2018 - Diary Number 9231 / 2018 - 08-Dec-2026 (Uploaded On 08-12-2026 18:32:34)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=92312018&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "SUYOG CO-OPERATIVE HOUSING SOCIETY VS. BHARATIBAI - - Diary Number 23283 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:04:43)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=232832026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "THE MANAGING DIRECTOR (SIPCOT) VS. THE SPECIAL TAHSILDAR, SIPCOT UNIT - SLP(C) No. 14323-14472/2020 - Diary Number 21499 / 2020 - 08-Dec-2026 (Uploaded On 08-12-2026 18:32:29)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=214992020&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "HARINDER SINGH VS. SURINDER SINGH - SLP(C) No. 15465/2025 - Diary Number 28483 / 2025 - 08-Dec-2026 (Uploaded On 09-12-2026 19:04:36)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=284832025&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "PURUSHOTTAM VS. LEELABAI - SLP(C) No. 41987/2026 - Diary Number 14799 / 2024 - 30-Nov-2026 (Uploaded On 08-12-2026 18:29:19)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=147992024&type=o&order_date=2026-11-30&from=latest_judgements_order",
+      "title": "ANKUR SHAHI VS. MANSI MAKKAR - SLP(C) No. 1676-1677/2026 - Diary Number 1329 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:04:29)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=13292026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "M/S ACCELARATED FREEZE DRYING CO. LTD. VS. COMMISSIONER OF INCOME TAX - C.A. No. 7365/2012 - Diary Number 13347 / 2011 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:53)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=133472011&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "GOVINDER SINGH VS. TEJINDER SINGH - SLP(C) No. 40488-40489/2026 - Diary Number 50689 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:04:23)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=506892026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "SATISH CHANDRA VS. EDELWEISS ASSET RECONSTRUCTION COMPANY LIMITED AUTHORISED OFFICER - - Diary Number 68242 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:48)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=682422026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "THE STATE OF ODISHA VS. BISWARANJAN BEHERA - SLP(C) No. 3643/2020 - Diary Number 46710 / 2019 - 08-Dec-2026 (Uploaded On 09-12-2026 19:04:16)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=467102019&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "GOMA DEVI VS. LAXMI NARAIN SHARMA - SLP(C) No. 41427/2026 - Diary Number 66469 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:43)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=664692026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "JAGDAMBA CO-OPERATIVE HOUSING SOCIETY LTD., VS. M/S PARISPARSH - SLP(C) No. 15180/2026 - Diary Number 23838 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:04:10)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=238382026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "RELIGARE ENTERPRISES LIMITED VS. CHANDRA SHEKHAR JHA AUTHORISED OFFICER - C.A. No. 9952-9953/2026 - Diary Number 39055 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:38)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=390552026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "BHATERI VS. SANJAY - SLP(C) No. 16018/2026 - Diary Number 24434 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:04:05)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=244342026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "SANJEEV KUMAR VS. STATE OF PUNJAB - SLP(Crl) No. 23970/2026 - Diary Number 75651 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:33)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=756512026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "SOMBEER VS. ROYAL SUNDERAM GENERAL INSURANCE COMPANY LIMITED - SLP(C) No. 22003/2026 - Diary Number 1507 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:03:58)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=15072026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "LAKHMURAM BAGHEL VS. STATE OF CHHATTISGARH - SLP(Crl) No. 23966/2026 - Diary Number 65821 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:28)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=658212026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "DATTA PRALHAD KAVAR VS. VIDARBHA IRRIGATION DEVELOPMENT CORPORATION - SLP(C) No. 27247/2026 - Diary Number 44570 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:03:51)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=445702026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "MEENU PATLE VS. STATE OF HARYANA - SLP(Crl) No. 23968/2026 - Diary Number 72367 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:23)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=723672026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "JUBBA KHAN VS. BHEEM SINGH GURJAR - SLP(C) No. 27967/2026 - Diary Number 27398 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:03:44)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=273982026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "ASSISTANT COMMISSIONER OF INCOME TAX VS. THEO CONNECT PVT LTD - MA 3644/2026 in SLP(C) No. 36817/2025 - Diary Number 17573 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:18)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=175732026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "B.K. BASAVARAJ VS. SANTOSH - SLP(C) No. 28069/2026 - Diary Number 74822 / 2025 - 08-Dec-2026 (Uploaded On 09-12-2026 19:03:37)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=748222025&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "SUKHWINDER SINGH VS. THE STATE OF PUNJAB - SLP(Crl) No. 23964/2026 - Diary Number 64529 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:13)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=645292026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "REEMA DEVI VS. SBI GENERAL INSURANCE COMPANY LTD. - SLP(C) No. 30164/2026 - Diary Number 47361 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:03:30)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=473612026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "PARMINDER SINGH @ KALA @ PARWINDER SINGH VS. STATE OF PUNJAB - SLP(Crl) No. 23969/2026 - Diary Number 73236 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:08)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=732362026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "R. MANAMOHAN, VS. K. JEGADESSAN - SLP(C) No. 30795/2026 - Diary Number 23408 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:03:21)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=234082026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "SIBU JOHN VS. STATE OF KERALA - SLP(Crl) No. 23273/2026 - Diary Number 55432 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:27:03)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=554322026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "DAVINDER KAUR VS. PARAMBIR SINGH (DECEASED) THROUGH LRS. - SLP(C) No. 31952/2025 - Diary Number 42328 / 2025 - 08-Dec-2026 (Uploaded On 09-12-2026 19:03:14)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=423282025&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "S. MANOHARAN VS. THE DISTRICT COLLECTOR - - Diary Number 34788 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:26:58)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=347882026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "RAJNI MISHRA@ RAJNI RAJHANS VS. PANKAJ RAJHANS - SLP(C) No. 34462/2026 - Diary Number 52448 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:03:07)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=524482026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "MAHENDRA SADAI VS. THE STATE OF BIHAR - SLP(Crl) No. 11507/2026 - Diary Number 27618 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:26:53)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=276182026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "GOPAL KRISHAN PURI VS. UCO BANK - SLP(C) No. 34679/2026 - Diary Number 52622 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:03:00)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=526222026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "V L ROBIAKA VS. THE SALVATION ARMY - - Diary Number 69379 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:26:49)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=693792026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "RAMAKKA VS. CHANNAMMA - SLP(C) No. 36054/2026 - Diary Number 56793 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:02:52)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=567932026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "MANEESH MOUDGIL VS. THE STATE N.C.T OF DELHI - SLP(Crl) No. 23115-23116/2026 - Diary Number 74424 / 2026 - 07-Dec-2026 (Uploaded On 08-12-2026 18:25:46)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=744242026&type=o&order_date=2026-12-07&from=latest_judgements_order",
+      "title": "K S GAHUNIA VS. M/S HARISONS - SLP(C) No. 36518/2026 - Diary Number 60965 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:02:43)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=609652026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "VAIBHAV SHASHIMOHAN AWASTHI VS. STATE OF MAHARASHTRA - SLP(Crl) No. 21547/2026 - Diary Number 65596 / 2026 - 07-Dec-2026 (Uploaded On 08-12-2026 18:25:03)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=655962026&type=o&order_date=2026-12-07&from=latest_judgements_order",
+      "title": "AABEL FARRON VS. THE DIRECTOR, DIRECTORATE OF SCHOOL EDUCATION - SLP(C) No. 37657/2026 - Diary Number 61738 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:02:34)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=617382026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "CENTRAL SANSKRIT UNIVERSITY VS. DR RAM NARAYAN THAKUR - R.P.(C) No. 11371/2026 in SLP(C) No. 24891/2026 - Diary Number 55856 / 2026 - 02-Dec-2026 (Uploaded On 08-12-2026 18:21:44)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=558562026&type=o&order_date=2026-12-02&from=latest_judgements_order",
+      "title": "PHILOMENA PEGADO VS. RECARDO REBELLO - SLP(C) No. 39262/2026 - Diary Number 58528 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 19:02:27)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=585282026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "ANIL PRASAD@ ANIL KUMAR GUPTA VS. THE STATE OF JHARKHAND - MA 3536/2026 in SLP(Crl) No. 2220/2019 - Diary Number 69961 / 2026 - 08-Dec-2026 (Uploaded On 08-12-2026 18:21:41)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=699612026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "title": "SHAREEF VS. SAJITHA - SLP(C) No. 23653/2019 - Diary Number 32781 / 2019 - 09-Dec-2026 (Uploaded On 09-12-2026 18:58:59)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=327812019&type=o&order_date=2026-12-09&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
       "type": "order",
-      "title": "RAJIV RANJAN VS. THE STATE OF JHARKHAND - - Diary Number 47654 / 2026 - 02-Dec-2026 (Uploaded On 08-12-2026 18:21:38)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=476542026&type=o&order_date=2026-12-02&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "THE EXECUTIVE ENGINEER AND ADMINISTRATIVE OFFICER VS. KOTTAISAMY - C.A. No. 2521-2523/2026 - Diary Number 38319 / 2019 - 28-Nov-2026 (Uploaded On 28-11-2026 17:17:10)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=383192019&type=j&order_date=2026-11-28&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "SHEOPUJAN SINGH @ S.P. SINGH VS. UNION OF INDIA - W.P.(C) No. 405/2025 - Diary Number 48577 / 2024 - 28-Nov-2026 (Uploaded On 28-11-2026 16:48:41)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=485772024&type=j&order_date=2026-11-28&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "DELHI DEVELOPMENT AUTHORITY VS. KRISHAN KANT SHARMA - SLP(C) No. 22237/2026 - Diary Number 35018 / 2026 - 27-Nov-2026 (Uploaded On 01-12-2026 17:14:25)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=350182026&type=j&order_date=2026-11-27&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "DARSHAN SINGH HANDA VS. STATE OF PUNJAB - Crl.A. No. 5636/2026 - Diary Number 58900 / 2024 - 27-Nov-2026 (Uploaded On 30-11-2026 17:17:36)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=589002024&type=j&order_date=2026-11-27&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "TRANSMISSION CORPORATION OF ANDHRA PRADESH LIMITED REPRESENTED BY ITS DIRECTOR, VS. JALADI SITA RAMA KOTESWARA RAO - C.A. No. 8998-9000/2026 - Diary Number 17084 / 2019 - 27-Nov-2026 (Uploaded On 28-11-2026 17:44:41)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=170842019&type=j&order_date=2026-11-27&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "ASST. GENERAL MANAGER VS. S. LOGANATHAN - C.A. No. 14920/2026 - Diary Number 66958 / 2025 - 27-Nov-2026 (Uploaded On 27-11-2026 18:48:42)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=669582025&type=j&order_date=2026-11-27&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "THE STATE OF UTTAR PRADESH VS. NOIDA POWER COMPANY LIMITED - C.A. No. 410/2023 - Diary Number 39737 / 2022 - 27-Nov-2026 (Uploaded On 27-11-2026 18:47:42)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=397372022&type=j&order_date=2026-11-27&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "STATE OF PUNJAB VS. NEERAJ RANA @ SONU - Crl.A. No. 1735-1737/2017 - Diary Number 25226 / 2017 - 27-Nov-2026 (Uploaded On 27-11-2026 18:31:48)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=252262017&type=j&order_date=2026-11-27&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "SUCHETA DALAL VS. UNION OF INDIA - W.P.(C) No. 185/2022 - Diary Number 6954 / 2022 - 27-Nov-2026 (Uploaded On 27-11-2026 16:46:18)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=69542022&type=j&order_date=2026-11-27&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "SHAIK IRFAN VS. THE STATE OF ANDHRA PRADESH - Crl.A. No. 3125/2025 - Diary Number 27079 / 2024 - 07-Dec-2026 (Uploaded On 07-12-2026 16:58:46)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=270792024&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "SHIVDUTT PANDEY @ SHIVDUTT RAM LOTAN PANDEY VS. STATE OF UTTAR PRADESH - SLP(Crl) No. 15162/2026 - Diary Number 46687 / 2026 - 03-Dec-2026 (Uploaded On 07-12-2026 16:58:01)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=466872026&type=o&order_date=2026-12-03&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "DCM ENGINEERING PRODUCTS VS. COMMISSIONER OF CENTRAL EXCISE JALLANDHAR (HEADQUARTER AT CHANDIGARH) - C.A. No. 4427/2011 - Diary Number 15320 / 2011 - 02-Dec-2026 (Uploaded On 07-12-2026 16:56:31)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=153202011&type=o&order_date=2026-12-02&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "SHAIK SHUKUR SAHEB VS. B. VENKATARAYAPPA - SLP(C) No. 14453-14455/2024 - Diary Number 25575 / 2024 - 07-Dec-2026 (Uploaded On 07-12-2026 16:56:31)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=255752024&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "DIRECTORATE OF ENFORCEMENT VS. AMIT AGGARWAL - SLP(Crl) No. 10899/2026 - Diary Number 26493 / 2026 - 03-Dec-2026 (Uploaded On 07-12-2026 16:54:34)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=264932026&type=o&order_date=2026-12-03&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "BHUPINDER SINGH VS. GRAM PANCHAYAT - SLP(C) No. 36060/2026 - Diary Number 58976 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:49:59)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=589762026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "M/S KASHISH DEVELOPERS PVT. LTD VS. ASHA SINGH - CONMT.PET.(C) No. 29/2025 in Crl.A. No. 904/2017 - Diary Number 15360 / 2024 - 07-Dec-2026 (Uploaded On 07-12-2026 16:49:55)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=153602024&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "A ANBU VS. GOVERNMENT OF TAMIL NADU - SLP(C) No. 29511/2026 - Diary Number 48055 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:49:26)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=480552026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "YAMPARALA JAGADISH VS. THE STATE OF ANDHRA PRADESH - SLP(Crl) No. 2101/2026 - Diary Number 5326 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:49:11)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=53262026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "ASHOK KESHAVRAO MUNDE VS. THE SECRETARY - - Diary Number 67881 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:48:42)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=678812026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "B. NAGESWARA RAO @ B NAGESHWAR RAO VS. B RAMA RAO - - Diary Number 28856 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:48:32)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=288562026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "RAGHAV KACKER VS. RUCHI CHAUDHURY - MA 3505/2026 in T.P.(Crl.) No. 58/2026 - Diary Number 53321 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:48:26)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=533212026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "MILAN KAPOOR VS. STATE OF MADHYA PRADESH - - Diary Number 30570 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:48:20)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=305702026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "BIRJESH KUMAR VS. SATYAPAL YADAV - SLP(Crl) No. 12190/2026 - Diary Number 36367 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:48:15)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=363672026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "T. GOPI REDDY VS. T. MALLESWARI - SLP(Crl) No. 22918-22919/2026 - Diary Number 67941 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:48:09)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=679412026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "THOPPU VENKATACHALAM ALIES N.D. VENKATACHALAM VS. S. JEYAKUMAR - C.A. No. 13577/2026 - Diary Number 61278 / 2026 - 04-Dec-2026 (Uploaded On 07-12-2026 16:47:37)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=612782026&type=o&order_date=2026-12-04&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "SHRADHA LENIN VS. STATE OF TAMIL NADU - SLP(Crl) No. 23527/2026 - Diary Number 75673 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:47:25)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=756732026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "HIRA SINGH AHIRWAR VS. THE STATE OF MADHYA PRADESH - R.P.(Crl.) No. 755/2026 in Crl.A. No. 2827/2023 - Diary Number 44784 / 2026 - 03-Dec-2026 (Uploaded On 07-12-2026 16:46:43)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=447842026&type=o&order_date=2026-12-03&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "STATE OF HIMACHAL PRADESH VS. AVINASH JAMWAL - C.A. No. 78/2016 - Diary Number 40010 / 2015 - 02-Dec-2026 (Uploaded On 07-12-2026 16:42:09)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=400102015&type=o&order_date=2026-12-02&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "DINESH KUMAR AGARWAL VS. STATE OF U.P. - SLP(C) No. 16484-16485/2026 - Diary Number 22735 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:41:34)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=227352026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "ARIF ANWAR HASHMI VS. THE STATE OF UTTAR PRADESH - W.P.(Crl.) No. 128/2025 - Diary Number 11755 / 2025 - 07-Dec-2026 (Uploaded On 07-12-2026 16:41:33)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=117552025&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "GOKUL ANILKUMAR AGGARWAL VS. DEBASHIS NANDA - C.A. No. 14022/2026 - Diary Number 67391 / 2026 - 04-Dec-2026 (Uploaded On 07-12-2026 16:41:31)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=673912026&type=o&order_date=2026-12-04&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "DADA BALU KHOT VS. BAPUSO BHAU KHOT - SLP(C) No. 41925/2026 - Diary Number 74608 / 2026 - 07-Dec-2026 (Uploaded On 07-12-2026 16:41:27)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=746082026&type=o&order_date=2026-12-07&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "STATE OF MADHYA PRADESH VS. PREETAM PRASAD DUBEY - - Diary Number 71792 / 2026 - 04-Dec-2026 (Uploaded On 07-12-2026 16:41:24)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=717922026&type=o&order_date=2026-12-04&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "SANJEEV KUMAR VS. STATE OF PUNJAB - Crl.A. No. 4614/2026 - Diary Number 3729 / 2026 - 28-Sep-2026 (Uploaded On 07-12-2026 16:55:51)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=37292026&type=fo&order_date=2026-09-28&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "AJAY KUMAR LAL VS. THE STATE OF BIHAR - C.A. No. 15384/2026 - Diary Number 10458 / 2025 - 03-Dec-2026 (Uploaded On 07-12-2026 16:56:58)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=104582025&type=o&order_date=2026-12-03&from=latest_judgements_order",
+      "title": "PADMARAJU S.L VS. MANAGING DIRECTOR B.M.T.C. - C.A. No. 15466-15467/2026 - Diary Number 8573 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 18:58:54)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=85732026&type=o&order_date=2026-12-09&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "PARTNER LEASE OOD VS. DEPUTY DIRECTOR - SLP(Crl) No. 13491/2025 - Diary Number 41357 / 2025 - 01-Dec-2026 (Uploaded On 07-12-2026 16:53:20)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=413572025&type=o&order_date=2026-12-01&from=latest_judgements_order",
+      "title": "RAJYA PARSHWA SHIKSHAK SAMANWAY SAMITY VS. PASCHIM BANGA SAMAGRA SHIKSHA MISSION - SLP(C) No. 29603/2024 - Diary Number 55646 / 2024 - 09-Dec-2026 (Uploaded On 09-12-2026 18:58:49)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=556462024&type=o&order_date=2026-12-09&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "UNION OF INDIA VS. ASHOK KUMAR SHUKLA - SLP(C) No. 24376/2026 - Diary Number 43181 / 2025 - 07-Dec-2026 (Uploaded On 07-12-2026 16:52:12)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=431812025&type=o&order_date=2026-12-07&from=latest_judgements_order",
+      "title": "ANSHU PANDE VS. MAYANK SHUKLA - T.P.(C) No. 96/2026 - Diary Number 201 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 18:58:45)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=2012026&type=o&order_date=2026-12-09&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "RATNA PODDAR VS. CHANDAN KANTI DHAR - SLP(C) No. 4336/2025 - Diary Number 3578 / 2025 - 07-Dec-2026 (Uploaded On 07-12-2026 16:49:44)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=35782025&type=o&order_date=2026-12-07&from=latest_judgements_order",
+      "title": "PREM RAM VS. MANAGING DIRECTOR - MA 1470/2025 in C.A. No. 4474/2015 - Diary Number 21426 / 2024 - 07-Dec-2026 (Uploaded On 09-12-2026 18:58:07)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=214262024&type=o&order_date=2026-12-07&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "ASHWIN BHARAT KHATER VS. URVASHI BHARAT KHATER - SLP(C) No. 23891/2023 - Diary Number 42571 / 2023 - 07-Dec-2026 (Uploaded On 07-12-2026 16:41:22)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=425712023&type=o&order_date=2026-12-07&from=latest_judgements_order",
+      "title": "THE STATE OF ODISHA VS. AMIYA KUMAR DAS - - Diary Number 44294 / 2026 - 07-Dec-2026 (Uploaded On 09-12-2026 18:58:02)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=442942026&type=o&order_date=2026-12-07&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "A P NAVITHA VS. THE STATE BY VIRAJPET, RURAL POLICE STATION - SLP(Crl) No. 1911/2025 - Diary Number 36028 / 2024 - 07-Dec-2026 (Uploaded On 07-12-2026 16:41:16)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=360282024&type=o&order_date=2026-12-07&from=latest_judgements_order",
+      "title": "DR. ABDULLAH VS. THE STATE OF KARNATAKA - SLP(Crl) No. 23891/2026 - Diary Number 47090 / 2026 - 07-Dec-2026 (Uploaded On 09-12-2026 18:57:57)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=470902026&type=o&order_date=2026-12-07&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "STATE OF UTTARAKHAND VS. ANURADHA RAI . - C.A. No. 13731/2024 - Diary Number 4298 / 2015 - 02-Dec-2026 (Uploaded On 07-12-2026 16:41:04)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=42982015&type=o&order_date=2026-12-02&from=latest_judgements_order",
+      "title": "HARISH ALIAS ROSHAN VS. LEELAVATI ALIAS REENA - - Diary Number 67042 / 2026 - 07-Dec-2026 (Uploaded On 09-12-2026 18:57:53)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=670422026&type=o&order_date=2026-12-07&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "SHRI RAM MISHRA VS. THE STATE OF CHHATTISGARH - Crl.A. No. 1122/2014 - Diary Number 29440 / 2013 - 02-Dec-2026 (Uploaded On 07-12-2026 16:40:56)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=294402013&type=o&order_date=2026-12-02&from=latest_judgements_order",
+      "title": "THE LEGAL CLAIMS MANAGER, SHRIRAM GENERAL INSURANCE COPMANY LIMITED VS. CHAMPA - SLP(C) No. 43912/2026 - Diary Number 69067 / 2026 - 07-Dec-2026 (Uploaded On 09-12-2026 18:57:48)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=690672026&type=o&order_date=2026-12-07&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "CHANDRA SEKHAR VS. NEERAJ KUMAR PANDEY - - Diary Number 31060 / 2026 - 02-Dec-2026 (Uploaded On 07-12-2026 16:40:51)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=310602026&type=o&order_date=2026-12-02&from=latest_judgements_order",
+      "title": "PATIL CONSTRUCTION AND INFRASTRUCTURE LTD VS. RAGHUNATH SHIVRAM NAIKADE - - Diary Number 71468 / 2026 - 07-Dec-2026 (Uploaded On 09-12-2026 18:57:43)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=714682026&type=o&order_date=2026-12-07&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "PREMA VS. SHARADA - R.P.(C) No. 11363/2026 in C.A. No. 4330/2026 - Diary Number 35080 / 2026 - 02-Dec-2026 (Uploaded On 07-12-2026 16:40:43)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=350802026&type=o&order_date=2026-12-02&from=latest_judgements_order",
+      "title": "SHIKHA RANI BORAL VS. BROADWAY CENTRE - SLP(C) No. 40133/2026 - Diary Number 68260 / 2026 - 07-Dec-2026 (Uploaded On 09-12-2026 18:57:38)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=682602026&type=o&order_date=2026-12-07&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "Y. KANNEMMA VS. Y. LAKSHMI DEVI - C.A. No. 9195/2016 - Diary Number 25751 / 2016 - 01-Dec-2026 (Uploaded On 07-12-2026 16:40:17)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=257512016&type=o&order_date=2026-12-01&from=latest_judgements_order",
+      "title": "BANKA NARASAMMA VS. AMBATI LAKSHMI - SLP(C) No. 41388/2026 - Diary Number 71701 / 2026 - 07-Dec-2026 (Uploaded On 09-12-2026 18:57:33)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=717012026&type=o&order_date=2026-12-07&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "R. KARPURA SUNDARA PANDIAN VS. THE STATE - Crl.A. No. 370/2026 - Diary Number 24824 / 2025 - 01-Dec-2026 (Uploaded On 07-12-2026 16:40:10)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=248242025&type=o&order_date=2026-12-01&from=latest_judgements_order",
+      "title": "SANJAY PRAKASH VS. STATE OF CHHATTISGARH - SLP(Crl) No. 23208-23210/2026 - Diary Number 73041 / 2026 - 07-Dec-2026 (Uploaded On 09-12-2026 18:57:24)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=730412026&type=o&order_date=2026-12-07&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "DURGA PRASAD DUBEY VS. STATE OF BIHAR - SLP(Crl) No. 9591/2026 - Diary Number 30623 / 2026 - 30-Nov-2026 (Uploaded On 07-12-2026 16:39:48)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=306232026&type=o&order_date=2026-11-30&from=latest_judgements_order",
+      "title": "ASHARFI BIND VS. THE STATE OF BIHAR - SLP(Crl) No. 11195/2026 - Diary Number 23041 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 18:56:39)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=230412026&type=o&order_date=2026-12-09&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "FAHAD VS. STATE OF U P - - Diary Number 37296 / 2025 - 28-Nov-2026 (Uploaded On 07-12-2026 16:39:30)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=372962025&type=o&order_date=2026-11-28&from=latest_judgements_order",
+      "title": "KIRTY AGARWAL VS. TEJ SHANKER MISHRA - CONMT.PET.(C) No. 931/2026 in C.A. No. 9836/2026 - Diary Number 66913 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:54)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=669132026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "AARTI SAHU VS. ASHISH SAHU - SLP(Crl) No. 19436/2025 - Diary Number 62578 / 2025 - 04-Dec-2026 (Uploaded On 07-12-2026 16:38:29)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=625782025&type=o&order_date=2026-12-04&from=latest_judgements_order",
+      "title": "ANJALI PRATIHARI VS. ASHISH SINGH TOMAR, - CONMT.PET.(C) No. 941/2026 in C.A. No. 3131/2025 - Diary Number 47688 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:49)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=476882026&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     },
     {
       "type": "order",
-      "title": "ADITYA RAJ VS. ADITYA KUMAR @ SHUBHAM - MA 1291/2026 - Diary Number 15243 / 2026 - 04-Dec-2026 (Uploaded On 07-12-2026 16:38:23)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=152432026&type=o&order_date=2026-12-04&from=latest_judgements_order",
+      "title": "SOUTH BIHAR POWER DISTRIBUTION COMPANY LIMITED (SBPDCL) VS. MD MAKSOOD ALAM - SLP(Crl) No. 24014/2026 - Diary Number 71090 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:44)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=710902026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "MEERABAI SHRIRAM PAWAR VS. LOKYABAI SAMBHAJI - SLP(C) No. 43714-43715/2026 - Diary Number 71233 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:39)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=712332026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "VUCHALA SUDHARSHAN REDDY VS. GOWRAM THIPPA REDDY - SLP(C) No. 43716/2026 - Diary Number 72480 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:34)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=724802026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "GULJAMA SHAH JAHIR SHAH VS. THE STATE OF MAHARASHTRA - SLP(C) No. 43657/2026 - Diary Number 73211 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:30)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=732112026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "CHRISTINE SWAROOP RAJ VS. STATE (THROUGH GOVT. OF NCT OF DELHI) - SLP(Crl) No. 23983/2026 - Diary Number 73277 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:25)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=732772026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "M/S. G.F. REALITY PVT LTD. VS. THE MUNICIPAL CORPORATION OF GREATER BOMBAY - SLP(C) No. 15360/2026 - Diary Number 13451 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:20)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=134512026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "MAVJIBHAI KALYANJIBHAI PATEL VS. NAVINCHANDRA MULJIBHAI SHAH - SLP(C) No. 22505/2025 - Diary Number 38480 / 2025 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:15)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=384802025&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "RAJINDER KUMAR CONTRACTOR VS. STATE OF HARYANA - SLP(C) No. 35572/2026 - Diary Number 57279 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:10)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=572792026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "BHARAT HEAVY ELECTRICAL LIMITED VS. ANAND ENGINEERING LIMITED - SLP(C) No. 40888/2026 - Diary Number 72852 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:05)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=728522026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "M/S. MEHRA STORES (STUDY BY JANAK) VS. RAJ KHURANA - SLP(C) No. 41392/2026 - Diary Number 71889 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:49:00)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=718892026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "STATE OF KERALA VS. M/S HI-LITE REALTORS (INDIA) LLP - SLP(C) No. 41466/2026 - Diary Number 72667 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:48:55)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=726672026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "RAJNISH KUMAR VS. BHARATH INFRA EXPORTS AND IMPORTS LTD - SLP(Crl) No. 22870/2026 - Diary Number 71303 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:48:50)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=713032026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "DESIREDDY JYOTHI VS. THE STATE OF TELANGANA - SLP(Crl) No. 23123/2026 - Diary Number 72176 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:48:45)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=721762026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "RAHUL MISHRA VS. THE STATE OF UTTAR PRADESH - SLP(C) No. 24520/2024 - Diary Number 42804 / 2024 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:44)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=428042024&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "JAI SINGH YADAV VS. THE STATE OF UTTAR PRADESH - SLP(C) No. 12179-12183/2025 - Diary Number 14297 / 2025 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:39)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=142972025&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "JAI BHAGWAN VS. THE STATE OF UTTAR PRADESH - SLP(C) No. 27413/2024 - Diary Number 49956 / 2024 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:34)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=499562024&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "SHAMSHER SINGH VS. HARPAL SINGH - SLP(C) No. 30708/2026 - Diary Number 47270 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:29)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=472702026&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "ASHEESH BARANWAL VS. STATE OF U.P. - - Diary Number 41909 / 2024 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:24)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=419092024&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "POOJA RANI GAUTAM VS. THE STATE OF UTTAR PRADESH - SLP(C) No. 21279/2024 - Diary Number 40875 / 2024 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:18)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=408752024&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "YEDDULA SUBBA REDDY VS. THE STATE OF ANDHRA PRADESH - SLP(C) No. 35853/2026 - Diary Number 61926 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:16)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=619262026&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "SHIVAM TIWARI VS. STATE OF UP - - Diary Number 39986 / 2024 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:11)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=399862024&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "ASSORT 1 CORP SERVICES LIMITED VS. AMRAVATI MUNICIPAL CORPORATION - SLP(C) No. 24005/2026 - Diary Number 41970 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:11)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=419702026&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "SHIVAM PANDEY VS. STATE OF U.P - SLP(C) No. 23351/2025 - Diary Number 39687 / 2025 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:06)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=396872025&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "RAVI KUMAR SAXENA VS. STATE OF U.P. - SLP(C) No. 21273/2024 - Diary Number 38554 / 2024 - 09-Dec-2026 (Uploaded On 09-12-2026 18:45:01)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=385542024&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "ANIL KABOTRA VS. THE CHANDIGARH ADMINISTRATION - SLP(C) No. 43679/2026 - Diary Number 72484 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:44:23)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=724842026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "M/S. GOOD LUCK FOOD AND BEVERAGES VS. THE STATE OF UTTAR PRADESH - SLP(C) No. 35854/2026 - Diary Number 61973 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:44:18)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=619732026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "MUNICIPAL CORPORATION OF DELHI VS. KIRAN DUTTA - SLP(C) No. 43678/2026 - Diary Number 70406 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:44:13)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=704062026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "RAVI KUMAR BID VS. COAL INDIA LIMITED - SLP(C) No. 43709/2026 - Diary Number 31772 / 2024 - 08-Dec-2026 (Uploaded On 09-12-2026 18:44:08)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=317722024&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "KENDRIYA BHANDAR VS. ATALNTIS AGRITECH PRIVATE LIMITED - SLP(C) No. 35501/2026 - Diary Number 60699 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:44:03)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=606992026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "KRITI GUPTA VS. DIPANSHU GUPTA - T.P.(C) No. 473/2026 - Diary Number 8445 / 2026 - 07-Dec-2026 (Uploaded On 09-12-2026 18:43:34)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=84452026&type=o&order_date=2026-12-07&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "CHOLAR RAM VS. PADAM SINGH - CONMT.PET.(C) No. 811-812/2026 in C.A. No. 7362-7363/2026 - Diary Number 50867 / 2026 - 04-Dec-2026 (Uploaded On 09-12-2026 18:43:10)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=508672026&type=o&order_date=2026-12-04&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "RAM DAYAL VS. DARSHAN SINGH - SLP(C) No. 41901/2026 - Diary Number 73901 / 2026 - 03-Dec-2026 (Uploaded On 09-12-2026 18:42:23)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=739012026&type=o&order_date=2026-12-03&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "ASHOK KUMAR JATANSINGH MEHTA VS. STATE OF MAHARASHTRA - - Diary Number 59917 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 18:37:50)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=599172026&type=o&order_date=2026-12-09&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "KAILASH @ MAHESH ASHOK PANCHAL VS. STATE OF MAHARASHTRA - SLP(Crl) No. 21351/2026 - Diary Number 64021 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:36:30)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=640212026&type=o&order_date=2026-12-08&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/latest-orders/"
+    },
+    {
+      "type": "order",
+      "title": "PAPPU VS. THE STATE OF UTTAR PRADESH - Crl.A. No. 2279/2025 - Diary Number 4334 / 2025 - 08-Dec-2026 (Uploaded On 09-12-2026 18:36:25)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=43342025&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     }
   ]
