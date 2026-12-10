@@ -1,10 +1,28 @@
 {
   "source_name": "Supreme Court of India",
   "source_url": "https://www.sci.gov.in/",
-  "fetched_at_utc": "2026-12-09T14:55:23.223432+00:00",
+  "fetched_at_utc": "2026-12-10T16:53:38.680945+00:00",
   "count": 100,
   "notice": "Unofficial index of links collected from publicly visible pages. Verify the original court record. This is not an official Supreme Court publication.",
   "items": [
+    {
+      "type": "judgment",
+      "title": "POPATBHAI KANABHAI MAKWANA VS. THE SECRETARY EDUCATION DEPARTMNT THE STATE OF GUJARAT - C.A. No. 15493/2026 - Diary Number 28996 / 2025 - 10-Dec-2026 (Uploaded On 10-12-2026 17:15:35)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=289962025&type=j&order_date=2026-12-10&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "judgment",
+      "title": "M/S. GRAND TOWER PRIVATE LTD. VS. THE STATE OF HARYANA - SLP(C) No. 1647-1648/2023 - Diary Number 13935 / 2022 - 10-Dec-2026 (Uploaded On 10-12-2026 17:02:03)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=139352022&type=j&order_date=2026-12-10&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "judgment",
+      "title": "IN RE: 2 MILLION LIVES AT RISK, CONTAMINATION IN JOJARI RIVER, RAJASTHAN VS. - SMW(C) No. 8/2025 - Diary Number 53967 / 2025 - 10-Dec-2026 (Uploaded On 10-12-2026 15:57:23)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=539672025&type=j&order_date=2026-12-10&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
     {
       "type": "judgment",
       "title": "PADMARAJU S.L VS. MANAGING DIRECTOR B.M.T.C. - C.A. No. 15466-15467/2026 - Diary Number 8573 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 19:01:20)",
@@ -585,24 +603,6 @@
       "type": "order",
       "title": "RAM DAYAL VS. DARSHAN SINGH - SLP(C) No. 41901/2026 - Diary Number 73901 / 2026 - 03-Dec-2026 (Uploaded On 09-12-2026 18:42:23)",
       "url": "https://www.sci.gov.in/view-pdf/?diary_no=739012026&type=o&order_date=2026-12-03&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/latest-orders/"
-    },
-    {
-      "type": "order",
-      "title": "ASHOK KUMAR JATANSINGH MEHTA VS. STATE OF MAHARASHTRA - - Diary Number 59917 / 2026 - 09-Dec-2026 (Uploaded On 09-12-2026 18:37:50)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=599172026&type=o&order_date=2026-12-09&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/latest-orders/"
-    },
-    {
-      "type": "order",
-      "title": "KAILASH @ MAHESH ASHOK PANCHAL VS. STATE OF MAHARASHTRA - SLP(Crl) No. 21351/2026 - Diary Number 64021 / 2026 - 08-Dec-2026 (Uploaded On 09-12-2026 18:36:30)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=640212026&type=o&order_date=2026-12-08&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/latest-orders/"
-    },
-    {
-      "type": "order",
-      "title": "PAPPU VS. THE STATE OF UTTAR PRADESH - Crl.A. No. 2279/2025 - Diary Number 4334 / 2025 - 08-Dec-2026 (Uploaded On 09-12-2026 18:36:25)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=43342025&type=o&order_date=2026-12-08&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     }
   ]
