@@ -23,20 +23,22 @@
     });
   }
 
-  // Current page in navigation
-  var file = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+  // Current page in navigation (supports both extensionless and .html URLs)
+  var file = (location.pathname.split('/').pop() || 'index').toLowerCase().replace(/\.html$/, '') || 'index';
   // Some pages belong under another menu item.
   var BELONGS_TO = {
-    'blogs.html': ['write-blog.html', 'articles.html'],
-    'journal.html': ['research-papers.html', 'legal-articles.html', 'case-notes.html', 'case-law.html', 'sample-paper-legal-compliance.html', 'sample-article-state-exemptions.html'],
-    'bare-acts.html': ['bns-guide.html', 'bnss-guide.html', 'bsa-guide.html', 'criminal-codes.html']
+    'blogs': ['write-blog', 'articles', 'read'],
+    'journal': ['research-papers', 'legal-articles', 'case-notes', 'case-law', 'sample-paper-legal-compliance', 'sample-article-state-exemptions', 'editorial-board'],
+    'bare-acts': ['bns-guide', 'bnss-guide', 'bsa-guide', 'criminal-codes']
   };
-  if (file.indexOf('article-') === 0) file = 'blogs.html';
+  if (file.indexOf('article-') === 0) file = 'blogs';
   Object.keys(BELONGS_TO).forEach(function (item) {
     if (BELONGS_TO[item].indexOf(file) > -1) file = item;
   });
   $$('.main-nav a').forEach(function (a) {
-    if ((a.getAttribute('href') || '').toLowerCase() === file) {
+    var href = (a.getAttribute('href') || '').toLowerCase().replace(/\.html$/, '');
+    if (href === './' || href === '/') href = 'index';
+    if (href === file) {
       a.setAttribute('aria-current', 'page');
     }
   });

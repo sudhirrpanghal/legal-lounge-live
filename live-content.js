@@ -34,16 +34,16 @@
     'case-note': 'Read the case note'
   };
   var BACK = {
-    'blog': ['blogs.html', 'Back to blogs'],
-    'article': ['blogs.html', 'Back to blogs'],
-    'research-paper': ['research-papers.html', 'Back to research papers'],
-    'legal-article': ['legal-blogs.html', 'Back to legal articles'],
-    'case-note': ['case-notes.html', 'Back to case notes'],
-    'job': ['careers.html#latest-opportunities', 'Back to careers & internships'],
-    'internship': ['careers.html#latest-opportunities', 'Back to careers & internships'],
-    'lounge-opening': ['community.html', 'Back to Join the Lounge'],
-    'lounge-event': ['events.html', 'Back to events'],
-    'worldwide-event': ['events.html', 'Back to events']
+    'blog': ['blogs', 'Back to blogs'],
+    'article': ['blogs', 'Back to blogs'],
+    'research-paper': ['research-papers', 'Back to research papers'],
+    'legal-article': ['legal-articles', 'Back to legal articles'],
+    'case-note': ['case-notes', 'Back to case notes'],
+    'job': ['careers#latest-opportunities', 'Back to careers & internships'],
+    'internship': ['careers#latest-opportunities', 'Back to careers & internships'],
+    'lounge-opening': ['community', 'Back to Join the Lounge'],
+    'lounge-event': ['events', 'Back to events'],
+    'worldwide-event': ['events', 'Back to events']
   };
 
   function esc(value) {
@@ -107,8 +107,19 @@
     return plain.length > max ? plain.slice(0, max - 1).replace(/\s+\S*$/, '') + '…' : plain;
   }
 
+  function slugify(text) {
+    return String(text || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+      .slice(0, 80);
+  }
+
   function readHref(item) {
-    return 'read.html?id=' + encodeURIComponent(item.id);
+    if (item.slug) return 'read?p=' + encodeURIComponent(item.slug);
+    var slug = slugify(item.title);
+    if (slug && item.id) return 'read?p=' + encodeURIComponent(slug) + '&id=' + encodeURIComponent(item.id);
+    return 'read?id=' + encodeURIComponent(item.id);
   }
 
   function isCareer(item) {
@@ -328,8 +339,37 @@
     part('actions').innerHTML = html;
   }
 
+  function updateReaderCanonical(item) {
+    var slug = item.slug || slugify(item.title);
+    var cleanUrl = 'https://legallounge.live/read?' + (slug ? 'p=' + encodeURIComponent(slug) + (item.slug ? '' : '&id=' + encodeURIComponent(item.id)) : 'id=' + encodeURIComponent(item.id));
+    var can = document.querySelector('link[rel="canonical"]');
+    if (can) can.setAttribute('href', cleanUrl);
+    var og = document.querySelector('meta[property="og:url"]');
+    if (og) og.setAttribute('content', cleanUrl);
+  }
+
+  function findItemBySlugFallback(slug) {
+    var types = ['blog', 'legal-article', 'research-paper', 'case-note', 'lounge-event', 'worldwide-event'];
+    return Promise.all(types.map(function (t) {
+      return fetch(API + '/api/content?type=' + encodeURIComponent(t), { headers: { Accept: 'application/json' } })
+        .then(function (r) { return r.ok ? r.json() : { items: [] }; })
+        .then(function (d) { return (d && d.items) || []; })
+        .catch(function () { return []; });
+    })).then(function (lists) {
+      for (var i = 0; i < lists.length; i++) {
+        for (var j = 0; j < lists[i].length; j++) {
+          var it = lists[i][j];
+          if (it && (it.slug === slug || slugify(it.title) === slug)) return it;
+        }
+      }
+      return null;
+    });
+  }
+
   function loadReader(root) {
-    var id = new URLSearchParams(window.location.search).get('id') || '';
+    var params = new URLSearchParams(window.location.search);
+    var id = params.get('id') || '';
+    var slug = params.get('p') || params.get('slug') || '';
     var status = root.querySelector('#readStatus'), back = root.querySelector('#readBack');
     var title = root.querySelector('[data-r="title"]');
 
@@ -338,23 +378,35 @@
       status.textContent = message;
     }
 
-    if (!/^[0-9a-f-]{36}$/i.test(id)) { fail('The link is incomplete. Please go back and open the item again.'); return; }
+    function applyItem(item) {
+      document.title = item.title + ' | Legal Lounge Live';
+      updateReaderCanonical(item);
+      fillReader(root, item);
+      var b = BACK[item.type] || BACK.blog;
+      back.href = b[0];
+      back.textContent = '← ' + b[1];
+      status.textContent = '';
+    }
 
-    fetch(API + '/api/content/' + encodeURIComponent(id), { headers: { Accept: 'application/json' } })
+    var isUuid = /^[0-9a-f-]{36}$/i.test(id);
+    var isSlug = /^[a-z0-9-]{2,120}$/i.test(slug);
+
+    if (!isUuid && !isSlug) { fail('The link is incomplete. Please go back and open the item again.'); return; }
+
+    var lookupKey = isUuid ? id : slug;
+    fetch(API + '/api/content/' + encodeURIComponent(lookupKey), { headers: { Accept: 'application/json' } })
       .then(function (r) {
+        if (r.status === 404 && !isUuid && isSlug) {
+          return findItemBySlugFallback(slug).then(function (found) {
+            if (found) return { item: found };
+            throw new Error('This item has been removed or is not published.');
+          });
+        }
         if (r.status === 404) throw new Error('This item has been removed or is not published.');
         if (!r.ok) throw new Error('This item could not be loaded right now. Please try again shortly.');
         return r.json();
       })
-      .then(function (data) {
-        var item = data.item;
-        document.title = item.title + ' | Legal Lounge Live';
-        fillReader(root, item);
-        var b = BACK[item.type] || BACK.blog;
-        back.href = b[0];
-        back.textContent = '← ' + b[1];
-        status.textContent = '';
-      })
+      .then(function (data) { applyItem(data.item); })
       .catch(function (err) { fail(err.message || 'This item could not be loaded.'); });
   }
 

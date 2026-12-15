@@ -336,7 +336,7 @@
         showComposeNotice(
           publish ? "Saved and published." : "Changes saved.",
           "success",
-          wasLive ? "read.html?id=" + encodeURIComponent(id) : ""
+          wasLive ? "read?id=" + encodeURIComponent(id) : ""
         );
         resetForm();
       } else {
@@ -352,7 +352,7 @@
         showComposeNotice(
           publish ? "Published." : "Saved as a draft. Publish it from the Drafts list when ready.",
           "success",
-          publish ? "read.html?id=" + encodeURIComponent(result.id) : ""
+          publish ? "read?id=" + encodeURIComponent(result.id) : ""
         );
         resetForm();
       }
@@ -487,7 +487,8 @@
     if (current === "Approved") {
       const view = document.createElement("a");
       view.className = "admin-link";
-      view.href = "read.html?id=" + encodeURIComponent(item.rowKey || item.id);
+      const slug = (item.title || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
+      view.href = "read?" + (slug ? "p=" + encodeURIComponent(slug) + "&" : "") + "id=" + encodeURIComponent(item.rowKey || item.id);
       view.target = "_blank";
       view.rel = "noopener";
       view.textContent = "View live →";
