@@ -1,7 +1,7 @@
 {
   "source_name": "Supreme Court of India",
   "source_url": "https://www.sci.gov.in/",
-  "fetched_at_utc": "2026-12-19T07:56:48.981246+00:00",
+  "fetched_at_utc": "2026-12-20T08:13:36.706806+00:00",
   "count": 100,
   "notice": "Unofficial index of links collected from publicly visible pages. Verify the original court record. This is not an official Supreme Court publication.",
   "items": [
@@ -153,6 +153,12 @@
       "type": "judgment",
       "title": "ANJU VS. STATE OF MADHYA PRADESH - Crl.A. No. 6142/2026 - Diary Number 37235 / 2025 - 17-Dec-2026 (Uploaded On 17-12-2026 15:29:14)",
       "url": "https://www.sci.gov.in/view-pdf/?diary_no=372352025&type=j&order_date=2026-12-17&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "order",
+      "title": "IN RE: PROTECTION OF TREES AND GREEN COVER IN THE TAJ TRAPEZIUM ZONE VS. - SMW(C) No. 8/2026 - Diary Number 27313 / 2026 - 17-Dec-2026 (Uploaded On 20-12-2026 12:31:56)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=273132026&type=o&order_date=2026-12-17&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
@@ -597,12 +603,6 @@
       "type": "order",
       "title": "B. SUBRAMANYAN VS. PRAVEEN JAYANTHILAL BAGRECHA - Crl.A. No. 6240-6247/2026 - Diary Number 55246 / 2026 - 27-Nov-2026 (Uploaded On 19-12-2026 12:58:49)",
       "url": "https://www.sci.gov.in/view-pdf/?diary_no=552462026&type=o&order_date=2026-11-27&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/latest-orders/"
-    },
-    {
-      "type": "order",
-      "title": "RAJNI PRAVIN KUMAR SHETE VS. PRAVIN KUMAR JANARDAN SHETE - SLP(C) No. 31327/2026 - Diary Number 52979 / 2026 - 18-Dec-2026 (Uploaded On 19-12-2026 12:58:47)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=529792026&type=o&order_date=2026-12-18&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/latest-orders/"
     }
   ]
