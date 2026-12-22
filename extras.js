@@ -152,7 +152,7 @@
   var activeIdx = -1;
   var cachedIndex = null;
 
-  var basePrefix = /\/bare-acts(\/|$)/i.test(window.location.pathname) ? '../' : '';
+  var basePrefix = /\/(bare-acts|exam-portal)(\/|$)/i.test(window.location.pathname) ? '../' : '';
 
   function loadIndex(cb) {
     if (cachedIndex) { cb(cachedIndex); return; }
@@ -381,7 +381,7 @@
 
   // 3. Register Service Worker (PWA offline caching)
   if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.hostname === 'localhost')) {
-    var swPath = /\/bare-acts(\/|$)/i.test(window.location.pathname) ? '../sw.js' : 'sw.js';
+    var swPath = /\/(bare-acts|exam-portal)(\/|$)/i.test(window.location.pathname) ? '../sw.js' : 'sw.js';
     navigator.serviceWorker.register(swPath).catch(function () {});
   }
 })();

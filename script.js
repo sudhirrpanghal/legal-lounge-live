@@ -24,7 +24,9 @@
   }
 
   // Current page in navigation (supports both extensionless and .html URLs)
-  var file = (location.pathname.split('/').pop() || 'index').toLowerCase().replace(/\.html$/, '') || 'index';
+  var pathLower = location.pathname.toLowerCase();
+  var file = (pathLower.split('/').pop() || 'index').replace(/\.html$/, '') || 'index';
+  if (/\/exam-portal(\/|$)/.test(pathLower)) file = 'learning';
   // Some pages belong under another menu item.
   var BELONGS_TO = {
     'blogs': ['write-blog', 'articles', 'read'],

@@ -1,0 +1,1302 @@
+[
+ {
+  "passage": "In the realm of contemporary literature, the interplay between character and setting is a nuanced dance that shapes the narrative’s essence. The setting, often described with painstaking detail, becomes more than a backdrop; it becomes a character, influencing the plot and character development. Consider, for instance, the barren expanse of the desert in Jhumpa Lahiri’s The Namesake. The arid landscape mirrors the sense of isolation felt by the protagonist, Gogol, as he navigates his identity crisis in a foreign land. The relentless sun and vast sands are not mere descriptions; they are the silent witnesses to his inner turmoil. On the other end of the literary spectrum, there is Arundhati Roy’s The God of Small Things. The lush, vibrant Kerala backwaters are not just the setting; they are a character woven into the fabric of the story. The teeming, humid landscape reflects the complex web of human relationships and secrets that unravel in the narrative. This interplay is not confined to contemporary literature alone. In Shakespeare’s timeless tragedy Macbeth, the eerie and foreboding setting of the Scottish moors casts a dark shadow over the characters’ actions. The moors, shrouded in mist and mystery, serve as an ever-present omen of the impending tragedy.",
+  "questions": [
+   {
+    "id": 1,
+    "stem": "In contemporary literature, how is the relationship between character and setting described in the passage?",
+    "options": [
+     "It is non-existent; characters and settings are entirely separate entities.",
+     "It is a complex interplay where the setting influences the plot and character development.",
+     "Characters and settings are interchangeable.",
+     "Settings are insignificant in contemporary literature."
+    ]
+   },
+   {
+    "id": 2,
+    "stem": "In the novel, The Namesake by Jhumpa Lahiri, what does the barren desert landscape symbolize?",
+    "options": [
+     "A thriving community.",
+     "The protagonist’s sense of isolation and identity crisis.",
+     "A lush, vibrant setting.",
+     "A happy, carefree life."
+    ]
+   },
+   {
+    "id": 3,
+    "stem": "What role does the Scottish moors play in Shakespeare’s Macbeth?",
+    "options": [
+     "It serves as a beautiful, serene landscape.",
+     "It has no influence on the characters’ actions.",
+     "It is an ever-present omen of impending tragedy.",
+     "It is a place for the characters to relax."
+    ]
+   },
+   {
+    "id": 4,
+    "stem": "What does the term “interplay” refer to in the context of the passage?",
+    "options": [
+     "A lack of interaction between characters and setting.",
+     "A complex relationship where the setting influences the narrative.",
+     "An insignificant connection between characters and setting.",
+     "A complete separation of characters and setting."
+    ]
+   },
+   {
+    "id": 5,
+    "stem": "Which of the following words best describes the setting in The God of Small Things?",
+    "options": [
+     "Boring.",
+     "Lush and vibrant.",
+     "Insignificant.",
+     "Dark and foreboding."
+    ]
+   },
+   {
+    "id": 6,
+    "stem": "What is the main theme discussed in the passage?",
+    "options": [
+     "The characters in contemporary literature are not influenced by their settings.",
+     "Setting in literature is unimportant.",
+     "In literature, settings can be as influential as characters in shaping the narrative.",
+     "Settings have no role in character development."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "The crisis of justice that is the subject matter of discussion in the media today is in fact the crisis of “justice for the middle class”. The main difference between India and the OECD (Organisation for Economic Cooperation and Development) countries is that whereas the middle class in these countries has reasonable access to justice, in India it does not. A vocal and powerful middle class has emerged in India since 1991. It is demanding reasonable access to justice. Much of the judicial reform effort will help meet this demand…\n\nThe question of justice for the poor is, however, an altogether different challenge. No country in the world has been able to secure justice for the poor. Most of the jails of the richest countries are filled with the poorest. The “masses” are more often victims of the criminal justice system than of crime. In India as well, jails are almost exclusively filled with the poor. The civil justice system is hardly accessible to them. They are often victimised by lawyers, touts and court staff. They are docket-excluded, a new type of untouchability. The language and the logic—and the colonial and feudal culture—of the judicial system are alien to them. It rarely takes cognisance of their needs and interests.\n\nTheir main concern, therefore, is to escape the attention of the justice system, criminal and civil. A landless Dalit person in the interior of Madhya Pradesh once gave me an insightful definition of a court from the perspective of the masses: “A court is a place where you are forcibly taken by the police to be punished; no one goes to a court.” In contrast, many lawyers and judges colloquially define a court as “a temple of justice where rights are protected”.\n\nThese sharply divergent visions mean that justice for one section is often injustice for another. Protecting the livelihood of traditional taxi and auto drivers from predatory pricing by corporate app-based taxi providers by imaginatively using the available tools of law to delay their incursion would be seen by the rich and by sections of the middle class as a failure of the judicial system, and possibly as also resulting in a downgrading of the “ease of doing business” measure. However, the masses would see such a judicial intervention as strong evidence of a good justice system. Although the conflict over competing visions of the nation and conflicting demands from social and economic segments have confined judicial reform of judicial administration mainly to “neutral” areas such as process reform, procedural law, technology, planning and court and case management, judge strength, and the workload of judges, there has been considerable improvement in these areas, and the judicial system has improved its performance.\n\n[Extracted, with edits, from “Justice and the Two Ideas of India”, by G. Mohan Gopal, Frontline]",
+  "questions": [
+   {
+    "id": 7,
+    "stem": "What is the central thesis of the above extract?",
+    "options": [
+     "The practice of untouchability takes various forms in modern India.",
+     "The imagination of justice for the rich and poor is vastly different.",
+     "Addressing judge strength and case-load management does not affect the performance of the judicial system.",
+     "Protecting the livelihood of traditional taxi drivers is contrary to the goals of ease of doing business."
+    ]
+   },
+   {
+    "id": 8,
+    "stem": "What does the author mean by ‘docket-excluded’ in the second paragraph?",
+    "options": [
+     "The poor do not have easy access to the justice system.",
+     "Courts do not list bail petitions of poor undertrial prisoners who populate the country’s jails.",
+     "The poor reject the judicial system as being alien to their language and logic.",
+     "The rich are excluded from the country’s prisons, which are mostly populated by the poor."
+    ]
+   },
+   {
+    "id": 9,
+    "stem": "Which of the following words best describes the experience of different segments of people with the justice system as described in the third paragraph?",
+    "options": [
+     "Symbiotic",
+     "Affective",
+     "Conflicting",
+     "Inter-dependent"
+    ]
+   },
+   {
+    "id": 10,
+    "stem": "Which of the following statements is the author most likely to agree with?",
+    "options": [
+     "The judicial system reflects the same power relationships as those that exist in society.",
+     "Access to the judicial system is determined more by a person’s economic status such as wealth and income, than by their social status, such as religion and caste.",
+     "The judicial system was made by the rich, for the rich, of the rich.",
+     "None of the above."
+    ]
+   },
+   {
+    "id": 11,
+    "stem": "Which of the following statements is the author most likely to disagree with?",
+    "options": [
+     "A truly representative democracy would ensure that the interests of the poor are also represented in the judicial system.",
+     "The Law ensures equality both in text and in practise.",
+     "The poor suffer most at the hands of lawyers and touts, compared to judges who might still pronounce judgments in their favour from time to time.",
+     "All of the above."
+    ]
+   },
+   {
+    "id": 12,
+    "stem": "What makes reform of judicial administration a ‘neutral’ area?",
+    "options": [
+     "Persons across socio-economic strata agree on the need to reform judicial administration.",
+     "There is consensus among political parties across the ideological and regional spectrum on reforms to judicial administration.",
+     "Reforms to judicial administration do not favour one class of people over another.",
+     "Reform of judicial administration is mandated by the Constitution, and thus lies beyond political considerations."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "Everything she wanted was here, at Carignano, in Kasauli. Here, on the ridge of the mountain, in this quiet house. It was the place, and the time of life, that she had wanted and prepared for all her life-as she realized on the first day at Carignano, with a great, cool flowering of relief - and at last she had it. She wanted no one and nothing else. Whatever else came, or happened here, would be an unwelcome intrusion and distraction. This she tried to convey to the plodding postman with a cold and piercing stare from the height of the ridge onto his honest bull back. Unfortunately, he did not look up at her on the hilltop but stared stolidly down at the dust piling onto his shoes as he plodded on. A bullock-man, an oafish ox, she thought bitterly. She stepped backwards into the garden and the wind suddenly billowed up and threw the pine branches about as though to curtain her. She was grey, tall and thin and her silk sari made a sweeping, shivering sound and she fancied she could merge with the pine trees and be mistaken for one. To be a tree, no more and no less, was all she was prepared to undertake. What pleased and satisfied her so, here at Carignano, was its barrenness. This was the chief virtue of all Kasauli of course-its starkness. It had rocks, it had pines, it had light and air. In every direction there was a sweeping view - to the north, of the mountains, to the south, of the plains. Occasionally an eagle swam through this clear unobstructed mass of light and air, that was all. And Carignano, her home on the ridge, had no more than that. Why should it? The sun shone on its white walls. Its windows were open the ones facing north opened on to the blue waves of the Himalayas flowing out and up to the line of ice and snow sketched upon the sky, while those that faced south looked down the plunging cliff to the plain stretching out, flat and sere to the blurred horizon. Yes, there were some apricot trees close to the house. There were clumps of iris that had finished blooming. There was the kitchen with a wing of smoke lifting out of its chimney and a stack of wood outside its door. But these were incidental, almost unimportant.\n\n[Extracted, with edits and revisions, from “Fire on the Mountain” by Anita Desai]",
+  "questions": [
+   {
+    "id": 13,
+    "stem": "What does the protagonist’s preference for “barrenness” and “starkness” at Carignano suggest about her personality?",
+    "options": [
+     "She enjoys a bustling and vibrant environment.",
+     "She values simplicity and minimalism in her surroundings.",
+     "She prefers lush and colorful landscapes.",
+     "She seeks constant stimulation and variety in her life."
+    ]
+   },
+   {
+    "id": 14,
+    "stem": "What do you get to know about the protagonist’s state of mind from her reaction towards the postman?",
+    "options": [
+     "She feels grateful for his presence and the assistance he offers.",
+     "She dislikes any disturbance or interruption in her solitude.",
+     "She feels suspicious and is interested in the lives of others.",
+     "She is disinterested and generally unaffected by the presence of others."
+    ]
+   },
+   {
+    "id": 15,
+    "stem": "What does the protagonist’s desire to be mistaken for a pine tree reveal about her mindset?",
+    "options": [
+     "She desires to be appreciated and noticed by others in society.",
+     "She has a deep admiration for the beauty of the pine trees.",
+     "She feels a sense of superiority over other living beings.",
+     "She yearns to one with nature and escapes from her human identity."
+    ]
+   },
+   {
+    "id": 16,
+    "stem": "The protagonist’s description of the nestlings’ screams as “shrill and maddening” shows that:",
+    "options": [
+     "She perceives the sounds to be out of tune yet soothing.",
+     "She considers the nestlings to be symbols of new life and vitality.",
+     "She finds the nestlings to be vexatious and irritating.",
+     "She feels a sense of protectiveness and care towards the nestlings."
+    ]
+   },
+   {
+    "id": 17,
+    "stem": "Which of the following statements are true about the protagonist’s overall state of mind in Carignano? Statement I: She experienced a sense of constant restlessness and anguish. Statement II: She felt isolated and disconnected from her environment. Statement III: She was content, fulfilled, and at peace with her surroundings.",
+    "options": [
+     "Statement I and II",
+     "Statement II and III",
+     "Only Statement II",
+     "Only Statement III"
+    ]
+   },
+   {
+    "id": 18,
+    "stem": "In the light of above passage, what role does nature play in the protagonist’s life at Carignano?",
+    "options": [
+     "It provides her with a source of creativity.",
+     "It offers her solace, peace, and a sense of belonging.",
+     "It serves as a reminder of the harsh realities of life.",
+     "It serves as a constant source of distraction and intrusion for her."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "English literature is a vast and diverse field that has left an indelible mark on the world of letters. From the eloquent plays of William Shakespeare to the complex novels of Jane Austen and the profound poetry of William Wordsworth, English literature offers a window into the human experience. One of the luminaries of English literature is William Shakespeare, often hailed as the greatest playwright in the history of English language. His works, including Hamlet, Macbeth, and Romeo and Juliet, are celebrated for their exploration of human nature, love, ambition, and tragedy. His characters, such as the tormented Hamlet and the star-crossed lovers Romeo and Juliet, continue to captivate readers and audiences worldwide.\n\nThe 19th century ushered in a new era of literary giants. Jane Austen’s novels, such as Pride and Prejudice and Sense and Sensibility, provide incisive social commentary through the lens of wit and romance. Austen’s heroines, like Elizabeth Bennet and Elinor Dashwood, remain beloved literary figures known for their intelligence and resilience. The Romantic era brought forth poets like William Wordsworth and Samuel Taylor Coleridge, who celebrated the beauty of nature and the emotional intensity of the individual. Wordsworth’s ‘‘I Wandered Lonely as a Cloud’’ and Coleridge’s ‘‘The Rime of the Ancient Mariner’’ are testament to the power of the written words to evoke profound emotions and imagery. Moving towards 20th century, English literature continued to evolve. Virginia Woolf’s ground-breaking novel Mrs. Dalloway explored the inner thoughts and lives of its characters with a modernist narrative style. Dystopian visions, as seen in George Orwell’s Nineteen Eighty-Four provided stark warnings about the dangers of totalitarianism and the erosion of individual freedom.\n\nToday, English literature is a global phenomenon, transcending borders and languages. Indian authors like Arundhati Roy, with her novel The God of Small Things, have won prestigious international literary awards. The book not only explores intricate family dynamics but also delves into the broader socio-political landscape of India. In summary, English literature is a testament to the enduring power of storytelling and the written word. It encompasses an array of authors, themes, and styles that continue to captivate and inspire readers across the world.",
+  "questions": [
+   {
+    "id": 19,
+    "stem": "Who is often regarded as the greatest playwright in the history of English language?",
+    "options": [
+     "Jane Austen",
+     "William Wordsworth",
+     "William Shakespeare",
+     "George Orwell"
+    ]
+   },
+   {
+    "id": 20,
+    "stem": "Which of Jane Austen’s novels is known for its social commentary and witty portrayal of romance?",
+    "options": [
+     "Nineteen Eighty-Four",
+     "Sense and Sensibility",
+     "“I Wandered Lonely as a Cloud”",
+     "“The Rime of the Ancient Mariner”"
+    ]
+   },
+   {
+    "id": 21,
+    "stem": "Who are the Romantic poets mentioned in the passage known for celebrating nature and intense human emotions?",
+    "options": [
+     "William Shakespeare and Virginia Woolf",
+     "George Orwell and Samuel Taylor Coleridge",
+     "William Wordsworth and Samuel Taylor Coleridge",
+     "Jane Austen and Arundhati Roy"
+    ]
+   },
+   {
+    "id": 22,
+    "stem": "What is the title of Virginia Woolf’s novel known for its modernist narrative style?",
+    "options": [
+     "Pride and Prejudice",
+     "Nineteen Eighty-Four",
+     "Mrs. Dalloway",
+     "The God of Small Things"
+    ]
+   },
+   {
+    "id": 23,
+    "stem": "Identify the 20th century novel mentioned in the passage that provides a warning about the dangers of totalitarianism?",
+    "options": [
+     "Nineteen Eighty-Four",
+     "Romeo and Juliet",
+     "Sense and Sensibility",
+     "“I Wandered Lonely as a Cloud”"
+    ]
+   },
+   {
+    "id": 24,
+    "stem": "What does the passage highlight as the enduring power of English literature?",
+    "options": [
+     "Its ability to win literary awards",
+     "The diversity of its authors, themes, and styles",
+     "Its ability to captivate and inspire only British readers",
+     "The decline of storytelling"
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "On the evening of the 10th, General Dyer arrived at Amritsar, and the Deputy-Commissioner handed over the civil power to him. He issued a proclamation by word of mouth that no meetings should be held. Two days later, after there had been no sort of riot, nor murder, General Dyer heard that a meeting was to be held at the Jallianwala Bagh. He proceeded there with about fifty troops, half British, half Indian, and a certain number of Ghurkas, armed with their kukris. The Jallianwala Bagh is an open space, half a mile square, which has one entry wide enough for three persons. The troops got in and lined up on a mound of debris. The walls, seven feet high, and the surrounding houses enclosed the people. There were, too, three alleys through which the people might have been able to pass. Within thirty seconds of the troops getting in, General Dyer gave orders to fire, and the crowd of people, estimated at anything from 5,000 to 20,000, who were sitting on the ground peacefully listening to the mob oratory, were fired on. The result of the troops’ fire into the mass of people we do not know. But we do know that Dyer’s own estimate of the casualties resulting from ten minutes continual individual firing, was 400 to 500 killed and 1,500 wounded. The people were not able to escape. They were people who had not offered any violence and who had not been warned. These people were shot down. After ten minutes, the ammunition was exhausted and the troops marched off, and they left 1,500 wounded there. There were men lying there for two days, dying of thirst, eating the ground, bleeding to death and nobody to look after them. Those who lived nearby came and carried away some of the wounded from the heap of dead and dying, but the unfortunate country people died there miserably of their wounds. This is what is done in 1919 in British India… Centuries hence you will find Indian children brought up to this spot, just as they visit now the Cawnpore Well, and you can imagine the feelings of these Indians for generations over this terrible business.\n\n[Col. Wedgwood, MP, speaking in the British Parliament, 22 December 1919]",
+  "questions": [
+   {
+    "id": 25,
+    "stem": "Which incident is described in the passage?",
+    "options": [
+     "Baisakhi festival at Amritsar, April 1919",
+     "Jallianwala Bagh Massacre, April 1919",
+     "Congress Protests of April 1919",
+     "Non-Cooperation movement, April 1919"
+    ]
+   },
+   {
+    "id": 26,
+    "stem": "Why did the General Dyer order to fire on the crowd?",
+    "options": [
+     "To bring the crowd under control",
+     "To scatter the crowd",
+     "To teach the crowd a lesson",
+     "To enforce the martial law"
+    ]
+   },
+   {
+    "id": 27,
+    "stem": "In the light of above passage, what was the intention of the speaker?",
+    "options": [
+     "To praise General Dyer",
+     "To expose the deeds of General Dyer",
+     "To get sympathy for the Indians who died",
+     "All of the above"
+    ]
+   },
+   {
+    "id": 28,
+    "stem": "After the incident, who helped the injured and the dying people?",
+    "options": [
+     "The army",
+     "The police",
+     "The civil administration",
+     "Some people who lived nearby"
+    ]
+   },
+   {
+    "id": 29,
+    "stem": "What would be the feelings of the Indian children brought up to the spot?",
+    "options": [
+     "Friendliness to the British rule",
+     "Bitterness about the British rule",
+     "A sense of helplessness",
+     "None of the above"
+    ]
+   },
+   {
+    "id": 30,
+    "stem": "What was the full name of General Dyer?",
+    "options": [
+     "Reginald Murree Harry Dyer",
+     "Reginald Royce Harry Dyer",
+     "Reginald Edward Harry Dyer",
+     "Reginald Coleman Harry Dyer"
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "On 7th October 2023, an armed conflict broke out between Israel and Hamas-led Palestinian militants from the Gaza Strip[o] after the latter launched a multi-pronged invasion of southern Israel. After clearing Hamas militants, the Israeli military retaliated by conducting an extensive aerial bombardment campaign on Gazan targets and followed up with a large- scale ground invasion of Gaza. More than 1,400 Israelis, mostly civilians, and more than 10,000 Palestinians have been killed in the fighting. Over 240 Israelis and foreign nationals were taken hostage and brought into the Gaza Strip.\n\nThe Hamas-led attack began in the morning of 7th October, as Palestinian militants in Gaza launched a barrage of over 5,000 rockets against Israeli cities and kibbutzim while some 3,000 Palestinian militants breached the Gaza-Israel barrier. Over 1,000 Israeli civilians were killed in more than a dozen massacres, including the Re’im music festival massacre, and military bases were attacked. Over 200 civilians and Israeli soldiers were captured or abducted and taken to the Gaza Strip. At least 44 countries, mostly from the Western world, characterized the massacres of civilians as terrorism. Hamas declared that the invasion was carried out in response to the ‘‘desecration of the Al-Aqsa Mosque’’, the Gaza Strip blockade, the construction of Israeli settlements, and Israeli settler violence against Palestinians in the West Bank.\n\nIsrael declared a state of war on 8th October, and its response to the attack has seen the most significant military escalation in the region since the Yom Kippur War. The current hostilities constitute the fifth war of the Gaza–Israel conflict, which is part of the broader Israeli– Palestinian conflict. In 2023, before the offensive started, an uptick in Israeli–Palestinian violence saw at least 247 Palestinians, 32 Israelis, and two foreigners killed. According to the Gaza Health Ministry, as of 6 November, over 10,000 Palestinians had been killed, including 79 UNRWA staff. Israel dropped a total of 6,000 bombs during the first six days of the conflict—nearly double the number of bombs dropped by the American-led CJTF—OIR in one month during the War against the Islamic State. There has been widespread killing of civilians, and human rights groups and a panel of United Nations special rapporteurs have accused both Israel and Hamas of war crimes.",
+  "questions": [
+   {
+    "id": 31,
+    "stem": "What was the reason for Hamas-led Palestinian militants’ attack on Israel?",
+    "options": [
+     "To retaliate against Israeli settler violence against Palestinians",
+     "In response to the desecration of the Western Wall",
+     "To protest against the construction of Palestinian settlements in the West Bank",
+     "To seek an end to the Gaza Strip blockade"
+    ]
+   },
+   {
+    "id": 32,
+    "stem": "What was the reaction of the international community to the killing of Israeli civilians?",
+    "options": [
+     "Condemned as terrorism by 44 countries",
+     "Ignored by most of the countries",
+     "Supported by the UN",
+     "Praised as a necessary measure by 10 countries"
+    ]
+   },
+   {
+    "id": 33,
+    "stem": "Which of the following is not true about the historical context of the Israel Hamas Conflict?",
+    "options": [
+     "The Palestinian refugees started settling under Ottoman rule in the late 19th Century",
+     "Hamas emerged during the first Intifada in the late 1980s",
+     "Hamas was formally known as the Islamic Resistance Movement",
+     "First Intifada was a Palestinian uprising against Israeli rule."
+    ]
+   },
+   {
+    "id": 34,
+    "stem": "What has been the response of the Israeli military to the Hamas-led attack?",
+    "options": [
+     "Declared a state of war and launched a ground invasion",
+     "Conducted an aerial bombardment campaign only",
+     "Asked for international intervention",
+     "Captured and imprisoned the militants responsible"
+    ]
+   },
+   {
+    "id": 35,
+    "stem": "What is the current hostilities known as in the Gaza-Israel conflict?",
+    "options": [
+     "Sixth war",
+     "Fifth war",
+     "Seventh war",
+     "Fourth war"
+    ]
+   },
+   {
+    "id": 36,
+    "stem": "Which major war does the current Gaza-Israel conflict resemble?",
+    "options": [
+     "Yom Kippur War",
+     "Iraq War",
+     "Six-Day War",
+     "Gulf War"
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "Today, India has become the fourth country in the world to touch the surface of the moon. This success becomes even greater when we look at the place from where India had started its journey. There was a time when India did not have the required technology and there was no support either. We used to be among the ‘Third World’ countries, standing in the third row. Today, India has become the fifth largest economy in the world. Today, from trade to technology, India is among the countries standing in the first row. In this journey from third row to first row, institutions like ISRO have played a major role. Today, you have taken ‘Make in India’ to the moon. I have seen the photo in which our moon lander has firmly set its foot on the moon like Angad. On one hand is the confidence of Vikram while on the other hand is the bravery of Pragyan. Our Pragyan is continuously leaving its footprints on the moon. The pictures taken from different cameras, which have just been released, and I have had the privilege of seeing, are indeed amazing. For the first time, since the beginning of human civilization, for the first time in the history of lakhs of years on the earth, man is looking at the pictures of that place with his own eyes. India has done the work of showing these pictures to the world! All the scientists like you have done it. Today, the whole world is acknowledging the significance of India’s scientific spirit, our technology and our scientific temperament. Chandrayaan Maha Abhiyan is a success not only for India but for the entire humanity.\n\n[Extracted from the Speech made by the Prime Minister of India Shri. Narendra Modi on the occasion of the landing of Chandrayaan 3 on 26th August 2023]",
+  "questions": [
+   {
+    "id": 37,
+    "stem": "In what did India become the fourth country in the world?",
+    "options": [
+     "Sending a spacecraft to the moon",
+     "Landing a spacecraft on the moon",
+     "Landing a man on the moon",
+     "Crashlanding (impacting) a spacecraft on the moon"
+    ]
+   },
+   {
+    "id": 38,
+    "stem": "What is the role of Pragyan?",
+    "options": [
+     "To move around the moon, leaving footprints",
+     "To take photographs of the moon, while moving",
+     "Showing these pictures to the world",
+     "To record the laser radiation"
+    ]
+   },
+   {
+    "id": 39,
+    "stem": "Name one institution that played a major role in bringing India to the forefront.",
+    "options": [
+     "Tata Industries",
+     "Indian Oil Corporation",
+     "ISRO",
+     "Reliance industries"
+    ]
+   },
+   {
+    "id": 40,
+    "stem": "What is the name of the moon lander and the rover?",
+    "options": [
+     "Vikram and Pragyan",
+     "Pragyan-2 and Vikram",
+     "Chandrayaan and Vikram",
+     "Chandrayaan and Pragyan"
+    ]
+   },
+   {
+    "id": 41,
+    "stem": "Whom did the Prime Minister address this to?",
+    "options": [
+     "To the people of India",
+     "To the world",
+     "To the students",
+     "To the scientists of ISRO"
+    ]
+   },
+   {
+    "id": 42,
+    "stem": "Which of the following countries in the world had touched the surface of the moon?",
+    "options": [
+     "United States of America, USSR, China, India",
+     "United States of America, Russia, China, India",
+     "United States of America, USSR, France, India",
+     "United States of America, Russia, Israel, India"
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "The 18th G20 Summit, in which the heads of states and governments will meet, on September 9 and 10 will be held in India’s national capital New Delhi. Over 25 world leaders along with other delegates are going to attend this mega event. One of the largest multilateral summits, the G20 Summit presents a significant diplomatic opportunity for India, which will convene with the adoption of a joint declaration by all the member states.\n\nIndia assumed the G20 Presidency on December 1 last year. The 18th G20 Summit in New Delhi is scheduled to be held on September 9-10. ……\n\nThe Group of Twenty (G20) comprises 19 countries …. and the European Union. The G20 members represent around 85% of the global GDP, over 75% of the global trade, and about two-thirds of the world population. …… World leaders from several countries and institutions will mark their presence at the event. They include US President Joe Biden, UK Prime Minister Rishi Sunak, Australian Prime Minister Anthony Albanese, Canadian Prime Minister Justin Trudeau and French President Emmanuel Macron. However, Russian President Vladimir Putin has opted out of the summit and foreign minister Sergei Lavrov will represent the country in his place. Chinese President Xi Jinping has also decided to skip the event and will send country’s Premier Li Qiang instead, according to sources. …….\n\nThe G20 Summit 2023 is being held under the theme – Vasudhaiva Kutumbakam (One Earth. One Family. One Future) – centered around the value of all life including human, animal, plant, and microorganisms and their interconnectedness on the planet Earth and in the wider universe. India’s presidency of the summit holds significance as it aims to become a voice for the ‘less developed’ global South in a world dominated by developed nations of the West. It is also likely to take up the issue of border tension with China. India, for its part, may attempt to straighten out its diplomatic intricacies with the West after it faced challenges due to the Russia-Ukraine conflict.\n\n[Extracted, with edits and revisions, from “India gears up for G20 Summit: Check event venue, guest list, special invitees”, Hindustan Times]",
+  "questions": [
+   {
+    "id": 43,
+    "stem": "The Group of Twenty (G20) is a forum for _______________. Select the correct option.",
+    "options": [
+     "International economic cooperation",
+     "International peace and security",
+     "International cooperation for combating money laundering",
+     "All of the above"
+    ]
+   },
+   {
+    "id": 44,
+    "stem": "The G20 Summit is hosted by the incumbent ‘Presidency’. The G20 Presidency is responsible for bringing together the G20 agenda in consultation with other members and in response to developments in the global economy. Which country will hold the Presidency in 2024?",
+    "options": [
+     "India",
+     "Indonesia",
+     "Brazil",
+     "Saudi Arabia"
+    ]
+   },
+   {
+    "id": 45,
+    "stem": "Which one of the following countries is not a member of the G20?",
+    "options": [
+     "Egypt",
+     "Mexico",
+     "Republic of Korea",
+     "Turkiye"
+    ]
+   },
+   {
+    "id": 46,
+    "stem": "At every G20 summit, the host country invites countries and institutions that are not members of the G20. Which among the following denotes the correct list of countries being G20 invitees to the Summit held in New Delhi in September 2023?",
+    "options": [
+     "Nepal, Bangladesh, Egypt, Netherlands",
+     "Bhutan, Mauritius, Nigeria, Oman",
+     "Bangladesh, Singapore, Spain, Netherlands",
+     "Sri Lanka, Egypt, UAE, Mauritius"
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "On 26th January 1950, we are going to enter into a life of contradictions. In politics, we will have equality and in social and economic structure, continue to deny the principle of one man one value. How long shall we continue to live this life of contradictions? How long shall we continue to deny equality in our social and economic life? If we continue to deny it for long, we will do so only by putting our political democracy in peril. We must remove this contradiction at the earliest possible moment else those who suffer from inequality will blow up the structure of democracy, which this Constituent Assembly has so laboriously built up.\n\nI feel that the constitution is workable, it is flexible and it is strong enough to hold the country together both in peacetime and in wartime. Indeed, if I may say so, if things go wrong under the new Constitution, the reason will not be that we had a bad Constitution. What we will have to say is that man was vile?\n\nThe third thing we must do is not be content with mere political democracy. We must note that our political democracy cannot last unless there lies at the base of social democracy. What does social democracy mean? It means a way of life, which recognizes liberty, equality and fraternity as the principles of life. … however, good a constitution may be, it is sure to turn out bad because those who are called to work it, happen to be a bad lot. However, bad a constitution may be, it may turn out to be good if those who are called to work it, happen to be a good lot. The working of a Constitution does not depend wholly upon the nature of the Constitution.\n\n[Excerpts from Dr. Ambedkar’s address to the Constituent Assembly, 25 November 1949]",
+  "questions": [
+   {
+    "id": 47,
+    "stem": "What is the life of contradiction referred to here?",
+    "options": [
+     "That of equality in politics but inequality in social and economic structure",
+     "That of inequality in politics but equality in social and economic structure",
+     "That of inequality in social structure but equality in economic structure",
+     "That of equality in politics and economic structure but inequality in social structure"
+    ]
+   },
+   {
+    "id": 48,
+    "stem": "What will happen, according to Dr. Ambedkar, if we continue to deny equality in our social and economic life?",
+    "options": [
+     "There will be no injustice",
+     "Our political democracy will be in danger",
+     "Equality in social and economic life will be achieved nevertheless",
+     "Our social and economic life will be in peril"
+    ]
+   },
+   {
+    "id": 49,
+    "stem": "What might be the cause, according to Dr. Ambedkar, if things go wrong under the new Constitution?",
+    "options": [
+     "That the Constitution was ignored",
+     "That the men called upon to work the Constitution were good",
+     "That the men called upon to work the Constitution were not good",
+     "That the Constitution was bad and failed the people"
+    ]
+   },
+   {
+    "id": 50,
+    "stem": "What does social democracy mean?",
+    "options": [
+     "Equality before the Law",
+     "Equality of opportunities",
+     "Equality in social life",
+     "Equality in economic life"
+    ]
+   },
+   {
+    "id": 51,
+    "stem": "When does a bad Constitution turnout to be good?",
+    "options": [
+     "When the people called upon to work it are good",
+     "When the people called upon to work it are bad",
+     "When the Constitution is amended",
+     "None of the above"
+    ]
+   },
+   {
+    "id": 52,
+    "stem": "Which of the following statement is not correct about what Dr. B.R. Ambedkar feel about the constitution?",
+    "options": [
+     "The Constitution is workable",
+     "The Constitution is flexible",
+     "The Constitution is strong enough to hold the country together in peacetime only",
+     "The Constitution is strong enough to hold the country together both in peacetime and in wartime"
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "The Indian legal system places a significant emphasis on protecting the rights and welfare of children. The Juvenile Justice (Care and Protection of Children) Act, 2015, is a vital piece of legislation in this regard. It is designed to ensure that children in conflict with the law receive special care, protection, and treatment, with the ultimate goal of their rehabilitation and reintegration into society. One of the key provisions of the Act is the establishment of Juvenile Justice Boards (JJBs) at the district level. These boards consist of a Metropolitan Magistrate or Judicial Magistrate of the first class and two social workers, at least one of whom should be a woman. The primary function of the JJB is to determine the age of the juvenile, the circumstances in which the offense was committed, and whether the juvenile should be sent to a special home or released on probation. The Act makes a clear distinction between a “child in conflict with the law” and a “child in need of care and protection.” A child in conflict with the law is one who has committed an offense, while a child in need of care and protection is a child who is vulnerable or at risk and requires special care and support. The Act introduces a unique approach to dealing with children who are in conflict with the law. For children between the ages of 16 and 18, who have committed heinous offenses, they can be tried as adults, subject to a preliminary assessment by the Juvenile Justice Board. This assessment considers the child’s mental and physical capacity to commit such an offense. If the board determines that the child should be tried as an adult, the case is transferred to the regular criminal courts.\n\nThe Act also places restrictions on the publication of information that could lead to the identification of a juvenile offender. This is done to protect the privacy and future prospects of the child.",
+  "questions": [
+   {
+    "id": 53,
+    "stem": "What is the primary objective of the Juvenile Justice (Care and Protection of Children) Act, 2015?",
+    "options": [
+     "To punish child offenders.",
+     "To rehabilitate and reintegrate children in conflict with the law.",
+     "To remove all forms of violence against children.",
+     "To increase the age of criminal responsibility."
+    ]
+   },
+   {
+    "id": 54,
+    "stem": "Who makes up the Juvenile Justice Board (JJB)?",
+    "options": [
+     "Two Judges.",
+     "A Metropolitan Magistrate and two Lawyers.",
+     "A Metropolitan Magistrate or Judicial Magistrate of the first class and two Social Workers.",
+     "Three Police Officers."
+    ]
+   },
+   {
+    "id": 55,
+    "stem": "What is the role of the Juvenile Justice Board (JJB)?",
+    "options": [
+     "To determine the punishment for juvenile offenders.",
+     "To decide whether a child should be sent to a regular prison.",
+     "To assess the age and circumstances of the juvenile, and make decisions on rehabilitation.",
+     "To prosecute child offenders."
+    ]
+   },
+   {
+    "id": 56,
+    "stem": "What is the distinction between a ‘‘child in conflict with the law’’ and a ‘‘child in need of care and protection’’ ?",
+    "options": [
+     "There is no distinction; both terms mean the same thing.",
+     "A ‘‘child in conflict with the law’’ has committed a crime, while a ‘‘child in need of care and protection’’ is vulnerable or at risk.",
+     "A ‘‘child in need of care and protection’’ is more likely to commit crimes.",
+     "A ‘‘child in conflict with the law’’ is an adolescent offender."
+    ]
+   },
+   {
+    "id": 57,
+    "stem": "Under what circumstances can children between the ages of 16 and 18 be tried as adults?",
+    "options": [
+     "They can always be tried as adults.",
+     "After a preliminary assessment by the Juvenile Justice Board.",
+     "When they have committed any offense, regardless of the severity.",
+     "When they reach the age of 18."
+    ]
+   },
+   {
+    "id": 58,
+    "stem": "What is the purpose of placing restrictions on the publication of information related to juvenile offenders?",
+    "options": [
+     "To increase the age of criminal responsibility.",
+     "To protect the privacy and future prospects of the child.",
+     "To encourage public shaming of juvenile offenders.",
+     "To help law enforcement track juvenile offenders."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "In India, the legal landscape surrounding online defamation is a subject of significant interest and debate. With the rise of social media, and online platforms, cases of online defamation have become increasingly common. Defamation refers to making false statements about someone that harm their reputation. Online defamation includes defamatory statements made on the internet, including social media, blogs, forums, and other online platforms. One critical aspect of online defamation is determining the liability of intermediaries, such as social media platforms or websites, for defamatory content posted by users. Section 79 of the Information Technology Act, 2000, provides a safe harbor for intermediaries, stating that they are not liable for third-party content if they act as intermediaries and follow due diligence in removing or disabling access to the content once notified. However, determining whether an intermediary has fulfilled its due diligence obligations can be complex. The Indian judiciary has been actively interpreting this provision. One significant case is the Shreya Singhal v. Union of India, in which the Supreme Court clarified that intermediaries are required to act upon a valid court order or government directive for content removal, not upon private complaints.\n\nThe court also emphasized that the intermediaries should not take a proactive role in monitoring content, as this could potentially infringe on free speech. While the law provides a safe harbor, it does not absolve intermediaries from their responsibilities. Online defamation cases often involve a balancing act between the right to freedom of expression and the right to reputation. The Indian legal system requires a careful examination of the content, context, and intent of the statements to determine whether they qualify as defamatory. Additionally, the plaintiff in an online defamation case must prove that the statement was false, damaging to their reputation, and made with a degree of fault, such as negligence or actual malice.",
+  "questions": [
+   {
+    "id": 59,
+    "stem": "What is the primary focus of the passage?",
+    "options": [
+     "The rise of social media in India.",
+     "The legal aspects of online defamation in India.",
+     "The role of intermediaries in online content.",
+     "The importance of free speech on the internet."
+    ]
+   },
+   {
+    "id": 60,
+    "stem": "What is online defamation, as described in the passage?",
+    "options": [
+     "Making harmful statements about someone in person.",
+     "False statements made on the internet that harm someone’s reputation.",
+     "Online harassment.",
+     "A form of political activism."
+    ]
+   },
+   {
+    "id": 61,
+    "stem": "What is the significance of Section 79 of the Information Technology Act, 2000, as mentioned in the passage?",
+    "options": [
+     "It defines defamation laws in India.",
+     "It provides safe harbor for intermediaries in cases of online defamation.",
+     "It regulates the content on social media platforms.",
+     "It allows private complaints against online defamation."
+    ]
+   },
+   {
+    "id": 62,
+    "stem": "According to the Supreme Court in the Shreya Singhal v. Union of India case, under what circumstances should intermediaries act in response to content removal?",
+    "options": [
+     "Upon receiving a private complaint.",
+     "Upon a valid court order or government directive.",
+     "Proactively to monitor content.",
+     "Only if the content is found to be defamatory."
+    ]
+   },
+   {
+    "id": 63,
+    "stem": "How does the Indian legal system balance the Right to Freedom of Expression and the Right to Reputation in online defamation cases?",
+    "options": [
+     "By favoring freedom of expression over reputation.",
+     "By favoring reputation over freedom of expression.",
+     "By carefully examining the content, context, and intent of statements.",
+     "By absolving intermediaries of their responsibilities."
+    ]
+   },
+   {
+    "id": 64,
+    "stem": "In an online defamation case, what must the plaintiff prove about the defamatory statement?",
+    "options": [
+     "That it was political activism.",
+     "That it was made with good intentions.",
+     "That it was true and intended to inform the public.",
+     "That it was false, damaging to their reputation, and made with a degree of fault."
+    ]
+   },
+   {
+    "id": 65,
+    "stem": "What is the role of intermediaries in the context of online defamation cases?",
+    "options": [
+     "To actively monitor and censor content.",
+     "To act upon private complaints for content removal.",
+     "To completely absolve themselves of liability.",
+     "To encourage online defamation."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "The Editors Guild of India has expressed concern over the “draconian provisions” of the Press and Registration of Periodicals (PRP) Bill, 2023, that can have an adverse impact on freedom of the press. The Guild added: “Editors Guild of India would like the proposed bill to ensure that publishing of news in India remains free of encumbrances and intrusive checks on publishers by the Registrar, and that the primary emphasis of the Registrar and the PRP remains ‘registration’ and not ‘regulation’, as the latter has the potential of restricting freedom of the press.” “In the definitions section, the term ‘specified authority’ gives power to government agencies beyond the Press Registrar, to conduct the functions of the Registrar, which could even include police and other law enforcement agencies. Given the intrusive, expansive, and vague nature of powers that the bill in any case allows to the Press Registrar, the power to further delegate this power to other government agencies including law enforcement agencies is deeply distressing,” the Guild said.\n\nThe statement says sections 4(1) and 11(4) allow the Registrar to deny the right to bring out a periodical and cancel the certificate of registration of a periodical to persons convicted of “terrorist act or unlawful activity” or “for having done anything against the security of the State”. “Interestingly, the PRB Act, 1867, had no such provisions. Given the liberal and arbitrary use of UAPA (which is the basis for defining ‘terrorist act’ and ‘unlawful activity’), as well as other criminal laws, including sedition, against journalists and media organisations to suppress freedom of speech, the Guild is deeply concerned by the introduction of these new provisions, and the way they can be misused to deny the right to bring out news publications to persons who are critical of governments,” it said. Among the other worrisome provisions listed by the Guild is Section 6(b), which gives power to the Press Registrar (as well as any other “specified authority”) to enter the premises of a periodical to “inspect or take copies of the relevant records or documents or ask any questions necessary for obtaining any information required to be furnished”.\n\n[Extracted, with edits and revisions from “Editors Guild of India expresses concern over draconian provisions of the Press and Registration of Periodicals Bills, 2023” published in The Telegraph dated 07-08-2023]",
+  "questions": [
+   {
+    "id": 66,
+    "stem": "The PRP Bill defines “newspaper” to mean a periodical of loose-folded sheets usually printed on newsprint and brought out daily or at least once in a week, containing information on current events, public news or comments on public news. Who among the following is covered by the definition of newspaper?",
+    "options": [
+     "Mr. X publishing news content on digital media.",
+     "Mr. Y publishing books containing the comments of the public on public news.",
+     "Mr. Z publishing news content in print media on weekly basis.",
+     "All of the above."
+    ]
+   },
+   {
+    "id": 67,
+    "stem": "Who among the following is not eligible to publish a periodical as per the PRP Bill?",
+    "options": [
+     "Mr. A convicted of waging war against Government of India.",
+     "Mr. B, accused of unlawful activities under the Unlawful Activities Prevention Act.",
+     "Mr. C, accused of terrorist activities under the Unlawful Activities Prevention Act.",
+     "All of the above."
+    ]
+   },
+   {
+    "id": 68,
+    "stem": "Which of the following is a threat to the freedom of press in India?",
+    "options": [
+     "Liberal use of Unlawful Activities Prevention Act against Journalists refrains journalists from tracing, tracking and publishing investigative articles because they apprehend that they might be linked with criminals.",
+     "Use of Sedition laws against journalists under the guise that through their articles they are promoting hatred and exciting disaffection against the government.",
+     "Levy of GST on newspapers.",
+     "Both (a) and (b)."
+    ]
+   },
+   {
+    "id": 69,
+    "stem": "The PRP Bill defines “specified authority” to mean a District Magistrate or Collector or such other officer as the State Government or, as the case may be, Union territory Administration may, by notification, specify. The PRP Bill is criticised by Editors Guild of India because:",
+    "options": [
+     "The definition of specified authority is too wide and can include even officers below the level of Collector. The PRP Bill enables the specified authority to perform the functions of Press Registrar General.",
+     "The PRP Bill confers various powers on the Press Registrar General including the power to register, deny registration, cancel the registration, etc.",
+     "The PRP Bill enables the specified authority to enter the premises of a periodical for inspection",
+     "All of the above."
+    ]
+   },
+   {
+    "id": 70,
+    "stem": "Freedom of press is not specifically guaranteed under the Constitution of India but is implied in Article 19(1)(a) i.e. Freedom of Speech and Expression. Therefore, freedom of press is part of fundamental rights.",
+    "options": [
+     "Freedom of press being a fundamental right, no law can be made for registration and denial of registration of newspapers.",
+     "Fundamental rights are not absolute rights and reasonable restrictions can be imposed on the exercise of fundamental rights and therefore, laws such as PRP Bill can be enacted.",
+     "Freedom of press being a fundamental right, journalists and press is exempt from the operation of general criminal law of the country.",
+     "None of the above."
+    ]
+   },
+   {
+    "id": 71,
+    "stem": "PRP Bill denies the right to publish periodicals to a person who has been found to have committed a terrorist act and has been convicted by a competent Court in India. Which of the following is most appropriate reason?",
+    "options": [
+     "The right to publish a periodical is denied because criminals do not possess any fundamental rights.",
+     "The right to publish a periodical is denied because such a person is a threat to the society and nation.",
+     "The right to publish a periodical is denied because they may not be neutral in reporting and may incite violence and spread disaffection against the state being themselves involved in terrorist acts.",
+     "All of the above."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "There are some advantages of the Digital Personal Data Protection Act (DPDPA), 2023. For instance, for the first time, personal data belonging to or identifying children will have to be classified separately, with such data carrying a greater degree of security and privacy. The law also seeks to reduce the rate and impact of data breaches targeting Indian businesses. The Digital Personal Data Protection law, however, goes a step beyond by imposing penalties for cases where data is breached as a result of a lack of implementation of adequate security controls. However, it could be said that the law isn’t balanced, because it provides wide exemptions to the processing of personal data to the government. For instance, data can be processed “in the interest of prevention, detection, investigation or prosecution of any offence … in India.” These kinds of exemptions are dangerous as they stand to legitimise widespread and unwarranted collection of data under the guise that such collection and processing may ultimately be useful for preventing or deterring a crime. Security agencies will have significant authority to collect and retain any data whatsoever, as is typically the case with exemptions relating to the maintenance of sovereignty, integrity, security of the state, preservation of public order, prevention of offences, and incitement to commit offences. The law also exempts processing of personal data held outside of India. The government is also exempt from being required to delete any data that it possesses, regardless of the purpose it may have been collected for, on the request of an individual, or by way of a prescribed data retention period. The government is not bound by purpose limitations, allowing data collected for one specified purpose be used for a new, incompatible purpose, which stands in contrast to the regulations imposed on businesses.\n\n[Extracted, with edits and revisions from “Digital Personal Data Protection Law Raises Questions About Consistency with Right to Privacy Ruling” published in The Wire dated 22-08-2023]",
+  "questions": [
+   {
+    "id": 72,
+    "stem": "Mr. Lal was suffering from a rare disease and the data relating of that was collected by the government. Suppose the DPDPA, 2023 provides exemptions for the government relating to data deemed “necessary for research, archiving or statistical purposes” if the personal data is not to be used to take any decision specific to a data principal and such processing is carried on in accordance with such standards as may be prescribed. Which of the following is most appropriate?",
+    "options": [
+     "The personal data of Mr. Lal can be preserved by the government till the research on rare disease is complete.",
+     "The data can only be used for taking any decision regarding Mr. Lal.",
+     "The personal data of Mr. Lal’s health conditions and his personal data can be preserved by; the private hospital forever and used for research by them without his consent.",
+     "All of the above."
+    ]
+   },
+   {
+    "id": 73,
+    "stem": "Suppose the DPDPA, 2023 provided exemption for the processing of personal data for the purpose of ascertaining the financial position of any person who has defaulted in payment of amount due on loan taken from a nationalised bank. Mr. X Commits a default in repayment of EMI of loan taken from a nationalized bank.",
+    "options": [
+     "The bank can demand access to and process the personal data of Mr. X relating to family history of ailments from which Mr. X or his family was suffering.",
+     "The bank can process the personal data of Mr. X viz., the particulars of the family, wife, children, brothers etc.",
+     "The bank can process the data of Mr. X for the purpose of ascertaining the assets and liabilities of the defaulter.",
+     "All of the above."
+    ]
+   },
+   {
+    "id": 74,
+    "stem": "Suppose Mr. Y, a citizen of India, is working in an MNC in New Zealand since 2021. The MNC has obtained personal details of the employee for the purpose of recovering the amount of indemnity bond if Mr. Y left the job within three years of joining.",
+    "options": [
+     "Mr. Y can file an application in India for protection of his digital personal data under the DPDPA if he leaves the job in September 2023, and returns to India.",
+     "Mr. Y, being a citizen of India, can claim protection against the MNC for misuse of his personal data even while serving in New Zealand.",
+     "The DPDPA 2023 is not applicable since the data is held outside India.",
+     "The DPDPA 2023, is not applicable since the data has been obtained before the enactment of DPDPA."
+    ]
+   },
+   {
+    "id": 75,
+    "stem": "If personal data is defined as any data about an individual who is identifiable by or in relation to such data, which of the following shall be classified as the personal data?",
+    "options": [
+     "Name of the Person.",
+     "Full Residential Address.",
+     "Aadhar Number.",
+     "All of the Above."
+    ]
+   },
+   {
+    "id": 76,
+    "stem": "In which of the following cases, the access to personal data shall be granted and the person whose data is accessed and processed cannot claim personal data protection?",
+    "options": [
+     "Mr. Z has committed many robberies and police wants to access his Aadhar details and fingerprint data for the purpose of tracing Mr. Z.",
+     "It is apprehended that a person identified as Mr. G would spread hatred among various communities which would lead to riots and Police intends to use the mobile number and other personal details of Mr. G for the purpose of preventing such crimes.",
+     "Both (A) and (B).",
+     "Neither (A) nor (B)."
+    ]
+   },
+   {
+    "id": 77,
+    "stem": "Which of the following is correct?",
+    "options": [
+     "Personal data collected by a health service provider can be sold to an insurance agency by the service provider without the consent of the concerned person.",
+     "Personal data collected by the government can be used for whatever purpose.",
+     "Personal data collected by the insurance company can be sold to mobile companies for mobile marketing without the consent of the concerned person.",
+     "All of the above."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "The Supreme Court on September 1 held that a child born of a void or voidable marriage can inherit the parent’s share in a joint Hindu family property. A three-judge Bench headed by Chief Justice of India D.Y. Chandrachud however clarified that such a child would not be entitled to rights in or to the property of any other person in the family. A voidable marriage is one that is made invalid by the husband or wife through a decree. A void marriage is invalid at its very inception. Chief Justice Chandrachud said the first step to the inheritance of a child from a void or voidable marriage would be to ascertain the exact share of his parent in the ancestral property. This could be done by means of conducting a “notional partition” of the ancestral property and calculating how much of the property the parent would have got immediately before his death. Once the share of the deceased parent in the property is ascertained through such a notional partition, his heirs, including his children by means of void or voidable marriage, would be entitled to their portions in the share.\n\nThe Chief Justice said that Section 16 of the Hindu Marriage Act has statutorily conferred legitimacy to children born out of void or voidable marriages. In fact, Chief Justice Chandrachud pointed out that Section 16(3) stipulates that children from void and voidable marriages would have a right to their parents’ property. The court said the intent of granting legitimacy to such children in the Hindu Marriage Act should also be reflected in the Hindu Succession Act, which governs inheritance. Children from void or voidable marriages come within the ambit of “legitimate kinship” and cannot be regarded as illegitimate by the Hindu Succession Act when it comes to inheritance.\n\nThe case before the three-judge Bench was focused on an amended provision in the Hindu Marriage Act, Section 16(3). The case was referred to a larger Bench in 2011 after a Division Bench of the apex court refused to follow past precedents and championed the cause of children born out of illegitimate marriages.\n\n[…] “With changing social norms of legitimacy in every society, including ours, what was illegitimate in the past may be legitimate today. The concept of legitimacy stems from social consensus, in the shaping of which various social groups play a vital role,” Justice Ganguly, who authored the 2011 judgment, had observed.\n\nDuring the hearings on the reference, Chief Justice Chandrachud had agreed with the Division Bench’s findings that children from void and voidable marriages had rights over the property, whether self-acquired or ancestral, of their parents.\n\n[Extracted with edits and revisions from “Children from void, voidable marriages entitled to parents’ share in ancestral property: Supreme Court”, by Krishnadas Rajagopal, The Hindu, https://www.thehindu.com/news/national/children-from-void-voidable-marriages-are- legitimate-can-claim-rights-in-parents-properties-sc/article67259229.ece ]",
+  "questions": [
+   {
+    "id": 78,
+    "stem": "Ashima and Ashok got married to each other in a traditional Hindu ceremony in Kolkata, after which they both moved to the USA, where Ashok had a job. In the USA, they had a child, whom they named Gogol. Many years later, Ashima found that Ashok was already married to Sushma before their wedding in Kolkata. Ashok and Sushma also had a child from their marriage, Arpita, who was older than Gogol by 4 years. Ashok explained to Ashima that although he had no intention of cheating on her, he had to keep his marriage to Sushma a secret since his parents would have never agreed as Sushma belonged to a different caste. Ashima is shocked to learn that her marriage to Ashok is void as per Hindu marriage laws since Ashok was already married before their wedding. She is trying to explore possibilities so that Gogol doesn’t lose his inheritance from his father’s side of the family. Based on your reading of the passage, what do you think is the correct position with respect to Gogol’s inheritance rights?",
+    "options": [
+     "Gogol could claim the entirety of Ashok’s share of the ancestral property.",
+     "Gogol would inherit the entire ancestral property as the only son of Ashok.",
+     "Gogol would inherit his share from within Ashok’s share of the full ancestral property without prejudice to the inheritance of other legal heirs, including Arpita.",
+     "Only Sushma and Arpita are the rightful legal heirs of Ashok."
+    ]
+   },
+   {
+    "id": 79,
+    "stem": "In the above fact scenario, consider a property that was purchased by Ashok from his own earnings in the USA, thereby not making it part of ancestral property but instead falling in the category of self-acquired property. Upon Ashok’s death, who would have inheritance rights over the said property?",
+    "options": [
+     "Sushma and Ashima.",
+     "Sushma, Ashima, Arpita, and Gogol, as they are all his rightful legal heirs.",
+     "Sushma, Arpita, and Gogol.",
+     "Sushma and Arpita."
+    ]
+   },
+   {
+    "id": 80,
+    "stem": "Based on your reading of the passage, how did the Hindu Marriage Act influence the outcome of the case on inheritance? Select one option from below:",
+    "options": [
+     "The amended provisions of the Hindu Marriage Act grant legitimacy to children from voidable marriages and therefore this logic should be extended to children born of voidable and void marriages under the Hindu Succession Act.",
+     "The amended provisions of the Hindu Marriage Act give legitimacy to the second marriage and therefore this should also have an impact on the Hindu Succession Act.",
+     "The amended provisions of the Hindu Marriage Act grant legitimate status to children from void or voidable marriages and therefore this should also extend to the Hindu Succession Act.",
+     "The Hindu Marriage Act has no bearing on the case in question."
+    ]
+   },
+   {
+    "id": 81,
+    "stem": "12-year-old Kausalya was married off to 23-year-old Dashrath in her maternal home in Uttar Pradesh. She completed her education after her marriage and went on to get a job as a teacher at a government school. Dashrath’s family, however, was opposed to her taking up a job outside the house and insisted that she should stay at home and look after her 2 sons, Ram and Lakshman. Kausalya, however, was very excited about starting her new job and sought advice from her younger sister, Vershini, who was training to be a lawyer. Vershini advises her that since she was married before she turned 18, her marriage was voidable and she could get it annulled. Kausalya, who was not very happy in her marriage, considers this option but is worried that her sons may lose their inheritance. Select the option that denotes correctly the status of Ram and Lakshman to inherit their father’s ancestral property.",
+    "options": [
+     "Kausalya’s children cannot inherit Dashrath’s ancestral property but can inherit his self-acquired property.",
+     "Both Ram and Lakshman can inherit their father’s share of the ancestral property irrespective of the voidable status of their parent’s marriage.",
+     "If Kausalya decides to annul her voidable marriage, she and her sons would lose all rights of inheriting ancestral property from Dashrath.",
+     "Ram and Lakshman can only inherit ancestral property from their mother’s side since she decided to annul the voidable marriage."
+    ]
+   },
+   {
+    "id": 82,
+    "stem": "Ajay is married to 2 women, Diya and Riya, and both don’t know of each other. He was married to Diya first, when they were both around 23 years of age and studying together in college. They have no children. He later got married to Riya in a temple, and she had no idea about his first marriage with Diya. Ajay and Riya have 2 children, Raj and Rani. One day, Riya found out about Diya from one of Ajay’s college friends. She wants to divorce Ajay but finds out that her marriage to him is void since he was already married at that time. At a loss, she goes to a lawyer to find out about the rights of her children to inherit property. Which is the most legally sound advice that the lawyer could give to her?",
+    "options": [
+     "He would say that her children can still inherit property from Ajay thanks to the Supreme Court judgment.",
+     "He would advise her to get her marriage registered so that they can inherit property.",
+     "He would advise her to ignore her marriage with Ajay since it is anyway a void marriage.",
+     "He would advise her to speak to Diya and sort it out with her so that her children can inherit property since she would have the final say."
+    ]
+   },
+   {
+    "id": 83,
+    "stem": "In the above scenario, Riya wants to know if there is any way in which the judgment can come to her aid while inheriting property owned by Ajay. What would the correct position of law?",
+    "options": [
+     "No, she cannot inherit property as the judgment merely talks about the rights of children from void marriages.",
+     "Yes, she should fight for her rights to inherit property.",
+     "Yes, Ajay would have to give her property since he cheated on her.",
+     "She would get an equal share of property as Diya, since they are both his wives who got married to him without knowing about each other."
+    ]
+   },
+   {
+    "id": 84,
+    "stem": "Srimati’s first marriage was void due to being within the prohibited degree of relationship. Dhanalakshmi, who is the daughter of Srimati from her first marriage confronts her mother once she finds her identity, demanding her share in her mother’s ancestral property. Srimati, however, subsequently married Dhrupad and has 2 daughters with him- Ira and Shira and is not interested in giving any property to Dhanalakshmi. Dhanalakshmi decides to assert her right in a court of law. How would Dhanalakshmi’s share be determined?",
+    "options": [
+     "Dhanalakshmi would not have any right in her mother’s share of the property since the right of inheritance pertains only to father’s share of property.",
+     "Dhanalakshmi could demand a notional partition and get a share from Srimati’s portion of her ancestral property.",
+     "Being a child from a void marriage, Dhanalakshmi has no rights of inheritance.",
+     "It is Srimati’s decision as to whom she gives rights in her property."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "Words remain an enigma, their presence within human sphere is a unique mystery. They form the intricate tapestry that convinces us of our existence, blurring lines between fact and fiction. An engagement with words is the most captivating, enchanting, and sometimes daunting encounter with the world. A word, a symbolic entity formed from the ethereal, exists neither as animate nor inanimate, yet pulsates with life. It can emanate warmth or coldness, absorb emotions, or stand as dry as a rock. Words can provoke smiles and elicit joy. They are like glow-worms, momentarily dispelling the surrounding darkness and act as life-saving rafts amid the tumultuous ocean waves. Words grant us the ability to explore the universe, and “to see a world in a grain of sand.” as William Blake noted. They impart a semantic existence to the lifeless, and bestow aesthetic form upon the formless. Scriptures say the word is the world. I say the world within the word is the abode of faith.",
+  "questions": [
+   {
+    "id": 85,
+    "stem": "What is the central theme of the passage?",
+    "options": [
+     "The history of the human language",
+     "The impact of words on human existence",
+     "The importance of storytelling",
+     "The mystery of human cognition"
+    ]
+   },
+   {
+    "id": 86,
+    "stem": "According to the passage, what does a ‘word’ symbolize?",
+    "options": [
+     "An inanimate object",
+     "An animate entity",
+     "A tangible entity",
+     "An intangible concept"
+    ]
+   },
+   {
+    "id": 87,
+    "stem": "How does the passage describe words’ ability to affect emotions?",
+    "options": [
+     "Words can only evoke positive emotions.",
+     "Words can absorb emotions and become emotion themselves.",
+     "Words have no impact on emotions.",
+     "Words can be devoid of emotions."
+    ]
+   },
+   {
+    "id": 88,
+    "stem": "“An engagement with words is the most captivating, enchanting, and sometimes daunting encounter with the world.” Which of the following conclusions can be drawn from the above statement?",
+    "options": [
+     "Words can be used to manipulate others.",
+     "The power of words should be used carefully.",
+     "Words can capture the atrocities of the world.",
+     "Words can paint a picture of the world in all its different colours."
+    ]
+   },
+   {
+    "id": 89,
+    "stem": "Which of the following strengthens the author’s idea of words being “like glow-worms momentarily dispelling the surrounding darkness”?",
+    "options": [
+     "Words help in understanding reality.",
+     "Words illuminate the mind of the reader.",
+     "Words help in escaping reality.",
+     "Words cast darkness in the mind of the reader."
+    ]
+   },
+   {
+    "id": 90,
+    "stem": "In the context of the passage, what is the significance of the “world within the word”?",
+    "options": [
+     "It refers to the power of language to create inspiration, energy and faith.",
+     "It signifies the author’s love for the global community.",
+     "It represents the mysteries hidden in language.",
+     "It describes the author’s mission to explore different cultures."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "Students have been abuzz over how artificial intelligence tools can do their homework and programmers over how these can increase their productivity or take away their jobs. As much as digitization has transformed the country in recent years, there is a widespread feeling that at some point around the horizon, AI shall rejig everything in even more fundamental, fantastic, and frightening ways. This is why deciding how the coming changes should be regulated is very important. TRAI has made a strong case for an independent statutory authority to ensure the responsible development and use of AI in the country, a global agency along similar lines shall likely be pitched at the G20 leaders’ summit, and interestingly even American MNC Microsoft has floated a blueprint for AI governance in India. The great size and diversity of its “data points” make India of great interest to all developers of AI technologies.\n\nBut India is only at their receiving end, nowhere close to the US and China’s advances. Although lately, it is becoming obvious how much state censorship is encumbering China’s large language modeling, the country is still very much in the game with PhDs in fields related to AI, investments in AI chip hardware design, and domestic generative models like Wu Dao. The scientific accomplishments of India’s Chandrayaan mission have seen it being wooed for various international space collaborations. This promises spinoff technological benefits across Indian industry and is also geo-strategically useful. Likewise, it is only with sufficient AI prowess that India shall really get to play at the high table of global rulemaking for AI. Knowing how much Indians’ future shall be shaped by generative AI needs matching efforts to create indigenous models. In this and at this stage, a proactive government role is key, rather than just waiting on some large corporation to do the needful. Missing this bus will after all be even more costly than missing the chip research one. Plus, GOI alone can push academia-industry collaborations with the necessary weight and urgency. This does not let other institutions off the hook. A US judge has rejected the copyright for an AI-generated artwork. Indian courts should start engaging with the broader issue of non-human agency rather than wait for precedence to be set elsewhere. Indian schools need to think beyond the ban-ChatGPT mindset. Let us lead instead of only being led.\n\n[Extracted from “First, get the tech: Unless India develops domestic AI heft, it wouldn’t play any meaningful part in global regulatory efforts”, Times of India]",
+  "questions": [
+   {
+    "id": 91,
+    "stem": "Which of the following is the author most likely to agree with?",
+    "options": [
+     "The best way to deal with the advancement of AI is to leave its regulation to market forces.",
+     "Government-driven control of AI is inefficient and shall promote red-tapism.",
+     "Private companies with their large capital and infrastructure design the most efficient AI governance models.",
+     "Government-led initiatives of AI regulation and development lead to efficient outcomes."
+    ]
+   },
+   {
+    "id": 92,
+    "stem": "Which of the following, if true, would most strengthen the main argument of the passage?",
+    "options": [
+     "Governments that lead the initiative on regulating and responding to the advancement of AI tools benefit the most from them.",
+     "Governments that don’t engage with generative AI and remain at its receiving end stay risk-averse with nothing to lose.",
+     "Governments that actively incentivise MNCs to participate in AI governance make the most out of the advancements in the field.",
+     "Governments that explore models of public-private partnership strike the right balance in regulating generative AI."
+    ]
+   },
+   {
+    "id": 93,
+    "stem": "Based only on the author’s statement that “Indian courts should start engaging with the broader issue of non-human agency rather than wait for precedence to be set elsewhere”, which of the following would the author be most likely to agree with?",
+    "options": [
+     "Courts should take the initiative by being innovative and laying down rules where no precedents exist.",
+     "Courts should wait for precedents and in the meantime refrain from engaging with the challenges presented by generative AI.",
+     "Courts should stop relying on precedents and decide cases on the basis of judicial wisdom.",
+     "Precedents are the best possible safeguard against arbitrary decision-making."
+    ]
+   },
+   {
+    "id": 94,
+    "stem": "If the information in the passage above is correct, which of the following must necessarily be true?",
+    "options": [
+     "AI regulation is the responsibility of the legislature alone.",
+     "AI regulation is the responsibility of courts and can’t be addressed through standalone statutory rules.",
+     "AI regulation is a collaborative effort involving all the institutions of the State.",
+     "AI regulation is the domain of private industry."
+    ]
+   },
+   {
+    "id": 95,
+    "stem": "Based on the author’s arguments, which of the following would result in weakening, rather than strengthening India’s position at the forefront of generative AI?",
+    "options": [
+     "Investing in indigenous AI chip hardware design and domestic generative models.",
+     "Exploring spinoff technological benefits with other scientific advancements like the Chandrayaan mission.",
+     "Introducing generative models like Wu Dao which have demonstrated success in other jurisdictions.",
+     "Locally developing technologies such as indigenous AI models."
+    ]
+   },
+   {
+    "id": 96,
+    "stem": "The author states that, “Missing this bus will after all be even more costly than missing the chip research one.” For this statement to be true, with which of the following statements about chip research must the author most likely agree?",
+    "options": [
+     "India lead chip research from its frontiers.",
+     "India was right to leave regulation of chip industry and research to MNCs.",
+     "India should have proactively played a role in responding to new research in chip technology.",
+     "The failure to respond to new developments in chip technology was a bigger loss than the potential failure to regulate generative AI."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "Imagine you have just been appointed as a consultant for a manufacturing company that is experiencing a decline in its production efficiency. The company produces a wide range of products, and the management is concerned about the overall output. Your task is to identify the root causes of this decline and recommend solutions. As you begin your investigation, you gather information and observe the following: • The company recently introduced a new production system that is more automated but requires highly specialized operators. • The workforce has reported a lack of motivation and job satisfaction, which has led to increased absenteeism. • There have been several breakdowns in the new machinery, leading to production delays and quality issues. • The company’s competitors have adopted similar automation technologies and are experiencing increased productivity. • Customer complaints about product quality have increased in recent months.",
+  "questions": [
+   {
+    "id": 97,
+    "stem": "Based on the information provided, which of the following is a potential root cause of the decline in production efficiency?",
+    "options": [
+     "The introduction of a new production system",
+     "Lack of motivation and job satisfaction among the workforce",
+     "Increased absenteeism",
+     "Breakdowns in machinery"
+    ]
+   },
+   {
+    "id": 98,
+    "stem": "What makes the introduction of the new production system a potential contributing factor to the decline in efficiency?",
+    "options": [
+     "The system is highly automated",
+     "It requires specialized operators",
+     "The machinery is prone to breakdowns",
+     "Competitors have adopted similar technologies"
+    ]
+   },
+   {
+    "id": 99,
+    "stem": "What is a critical difference between the company’s situation and that of its competitors?",
+    "options": [
+     "Both the company and its competitors have introduced new production systems.",
+     "The competitors have experienced increased customer complaints.",
+     "The company’s workforce lacks motivation and job satisfaction.",
+     "The company’s machinery is prone to breakdowns."
+    ]
+   },
+   {
+    "id": 100,
+    "stem": "How might the increased absenteeism affect production efficiency?",
+    "options": [
+     "It might lead to increased quality issues.",
+     "It might result in longer machinery breakdowns.",
+     "It could lead to delays in production.",
+     "It has no impact on production efficiency."
+    ]
+   },
+   {
+    "id": 101,
+    "stem": "What could be a possible solution to address the decline in production efficiency?",
+    "options": [
+     "Hire more specialized operators for the new system.",
+     "Implement a motivation and job satisfaction program for the workforce.",
+     "Upgrade the machinery to reduce breakdowns.",
+     "Purchase new machinery to replace the automated system."
+    ]
+   },
+   {
+    "id": 102,
+    "stem": "Based on the information provided, what is a potential consequence of increased customer complaints about product quality?",
+    "options": [
+     "It indicates that the company’s competitors are also experiencing quality issues.",
+     "It suggests that the company’s products are meeting customer expectations.",
+     "It may lead to a loss of customers and reputation damage.",
+     "It shows that the company’s automated system is performing well."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "In a world where aspirations for upward mobility are fervent, the opportunities for achieving such dreams remain limited. When one generation falls short, the mantle of ambition passes to the next, embedding within it a heavy burden of responsibility. Failing to meet these expectations can lead to profound sorrow, and in the direst cases, even to suicide. It’s in this landscape that coaching institutes assume a significant role, cultivating an atmosphere of uncertainty among students and parents. A stark discrepancy emerges between preparation for board examinations and competitive tests, amplifying the inequalities that plague the education system. The coaching industry’s massive marketing campaigns further exacerbate the situation, with some strategies veering into ethical grey areas. The tests themselves, designed to be more challenging than standardised exams, set the stage for feelings of inadequacy and self-doubt when not conquered. Our educational system is tailored to gauge an individual’s merit through examinations. Eminent thinker Michael J Sandel dubs this system the “tyranny of merit”, a sentiment echoed by the Supreme Court of India. Upholding the OBC reservation judgment, the Court called for a deeper evaluation of the “idea of merit”, highlighting its nuanced nature. Merit as a concept remains shrouded in misunderstanding and often goes unexamined within school curriculum. Adapting to new living arrangements, sourcing nourishing meals, battling isolation, and grappling with commutes form the backdrop against, which education unfolds. For marginalised communities and gender minorities, these hurdles are often amplified. Social media algorithms exacerbate mental health concerns, sowing loneliness and impeding attention spans and creativity. Technology emerges as a potential equaliser in this landscape. Online platforms now offer preparation opportunities from the comfort of one’s home. Government-curated or market-driven content could usher in a new era of accessibility.\n\n[Extracted, with edits and revisions from “Kota suicides: Coaching institutes manufacture insecurity — moving beyond the tyranny of merit might help” authored by Akash Kumar and published in The Indian Express dated September 2, 2023]",
+  "questions": [
+   {
+    "id": 103,
+    "stem": "As per the author, which one of the following is not likely leading to suicide among the students?",
+    "options": [
+     "Incorrect marketing strategies by the coaching institutes.",
+     "Burdening of ambitions by one generation to another.",
+     "Creation of hostile environment by the coaching institutes.",
+     "Living in a surrounding with different background and culture."
+    ]
+   },
+   {
+    "id": 104,
+    "stem": "Which of the following is not true regarding the education system as per the opinion of the author?",
+    "options": [
+     "It is primarily based on the merit of the students.",
+     "Merit of the students is not the determining factor.",
+     "Examination plays a pivotal role in the education system.",
+     "An individual’s merit cannot be identified without examination."
+    ]
+   },
+   {
+    "id": 105,
+    "stem": "Which of the following strengthens the argument regarding the ‘idea of merit’ as per the above-mentioned passage?",
+    "options": [
+     "True merit is multifaceted and extends beyond performance in a single competitive examination.",
+     "Pervasive inequalities can only be identified with the help of a single competitive examination.",
+     "True merit is not multifaceted and does not extend beyond performance in a single competitive examination.",
+     "The school education ensures the proper implementation of the idea of merit."
+    ]
+   },
+   {
+    "id": 106,
+    "stem": "Which of the following is correct regarding the inequalities mentioned by the author?",
+    "options": [
+     "There is no difference between the preparation of board and competitive examination.",
+     "Education system accommodates the inequalities.",
+     "Competitive examination leads to social equality.",
+     "There are existing inequalities which are enlarged by the competitive examinations."
+    ]
+   },
+   {
+    "id": 107,
+    "stem": "Which of the following statements reflects the use of online platforms for education as per the author?",
+    "options": [
+     "It provides equal opportunity to all the students irrespective of caste or creed.",
+     "It encourages the students to prepare for examination.",
+     "It should be the only means to education.",
+     "It cannot be accessed by majority of the people due to technological impediments."
+    ]
+   },
+   {
+    "id": 108,
+    "stem": "Which one of the following is not a challenge for quality education?",
+    "options": [
+     "Influence of social media.",
+     "Mental health of the students and parents.",
+     "Availability of online resources.",
+     "Lack of competitive atmosphere among the peers."
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "Automobiles are the most preferred mode of transport because they allow us to cover large distance quickly. Resultantly, vehicles have been developed that run on diesel, petrol and even on electricity, which is a remarkable innovative development. During a survey about the percentage wise distribution of cars in four different states, the information regarding ratio between the diesel engine cars, petrol engine cars and electric cars was collected. Total number of cars for which data was collected was 8000. Of these, State 1 had 15% of the total cars in the ratio of 3:4:1 (diesel, petrol and electric); State 2 had 20% of the total cars in the ratio of 5:3:2 (diesel, petrol and electric); State 3 had 30% of the total cars in the ratio of 4:5:3 (diesel, petrol and electric), and; State 4 had 35% of the total cars in the ratio of 7:5:2 (diesel, petrol and electric).\n\nBased on the above information, answer the following questions.",
+  "questions": [
+   {
+    "id": 109,
+    "stem": "If 45% of the electric cars in State 4 are air conditioned (AC) and remaining are non-AC, what is the number of non-AC cars?",
+    "options": [
+     "380",
+     "240",
+     "220",
+     "180"
+    ]
+   },
+   {
+    "id": 110,
+    "stem": "Number of petrol cars in State 2 is how much percentage more than the number of diesel cars in State 1?",
+    "options": [
+     "4.67%",
+     "9.23%",
+     "3.33%",
+     "6.67%"
+    ]
+   },
+   {
+    "id": 111,
+    "stem": "What is the ratio of diesel cars in State 4 to electric cars in State 3?",
+    "options": [
+     "7:3",
+     "3:7",
+     "7:4",
+     "4:7"
+    ]
+   },
+   {
+    "id": 112,
+    "stem": "Compute the percentage of total electric cars to total cars in all the States.",
+    "options": [
+     "19.37%",
+     "18.37%",
+     "18.73%",
+     "19.57%"
+    ]
+   },
+   {
+    "id": 113,
+    "stem": "What is the difference between number of petrol cars in State 3 and diesel cars in State 1?",
+    "options": [
+     "350",
+     "400",
+     "500",
+     "550"
+    ]
+   },
+   {
+    "id": 114,
+    "stem": "What is the average number of diesel cars in all the States?",
+    "options": [
+     "810",
+     "862.5",
+     "886",
+     "912.5"
+    ]
+   }
+  ]
+ },
+ {
+  "passage": "A survey was conducted about the population of a particular region having working population of three lacs and information was collected about self-employed persons, casual wage workers, regular salaries employees of both urban and rural areas of the region. Self-employment is a key source of income in both rural and urban areas but it is more prevalent in rural areas (56% of the rural population) than in urban areas (40% of the urban population). Rural population was 48% of the total population. Regular salaried workers in urban areas were 48% of the urban population whereas in rural areas, regular salaried workers constituted 12% of the rural population. During the survey, the casual wage workers were found to be more common in rural areas than in urban areas. Casual wage workers in rural areas were 32% of the rural population whereas it was 12% of the urban population in urban areas.\n\nBased on the above information, answer the following questions.",
+  "questions": [
+   {
+    "id": 115,
+    "stem": "By what percentage the number of self-employed workers in rural areas is more than the number of self-employed workers in urban areas?",
+    "options": [
+     "29.23",
+     "33.24",
+     "35.01",
+     "34.32"
+    ]
+   },
+   {
+    "id": 116,
+    "stem": "What is the ratio of urban and rural working population?",
+    "options": [
+     "12:13",
+     "11:12",
+     "13:12",
+     "03:08"
+    ]
+   },
+   {
+    "id": 117,
+    "stem": "If urban population of the region increased from 52% to 56% and percentage of self employed in urban region remains same, then number of self-employed people in urban areas are:",
+    "options": [
+     "66840",
+     "68640",
+     "62700",
+     "67200"
+    ]
+   },
+   {
+    "id": 118,
+    "stem": "What is the total number of regular salaried employees of the region?",
+    "options": [
+     "90216",
+     "91260",
+     "92160",
+     "96210"
+    ]
+   },
+   {
+    "id": 119,
+    "stem": "What is the percentage of regular salaried employees in rural areas corresponding to the number of casual wage workers in urban areas?",
+    "options": [
+     "72.3%",
+     "79.8%",
+     "88.7%",
+     "92.3%"
+    ]
+   },
+   {
+    "id": 120,
+    "stem": "If 60% of the total working population of the region were self-employed in rural areas and 40% of total population were self-employed in urban areas, then what is the ratio of rural self-employed to urban self-employed?",
+    "options": [
+     "2:3",
+     "3:2",
+     "13:18",
+     "18:13"
+    ]
+   }
+  ]
+ }
+]
