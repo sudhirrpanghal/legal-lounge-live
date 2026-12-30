@@ -1,7 +1,7 @@
 {
   "source_name": "Supreme Court of India",
   "source_url": "https://www.sci.gov.in/",
-  "fetched_at_utc": "2026-12-29T09:39:14.268470+00:00",
+  "fetched_at_utc": "2026-12-30T09:22:23.884307+00:00",
   "count": 100,
   "notice": "Unofficial index of links collected from publicly visible pages. Verify the original court record. This is not an official Supreme Court publication.",
   "items": [
@@ -153,6 +153,24 @@
       "type": "judgment",
       "title": "MADNESHWAR RAI VS. STATE OF UTTAR PRADESH - Crl.A. No. 6153/2026 - Diary Number 66481 / 2025 - 17-Dec-2026 (Uploaded On 17-12-2026 15:29:51)",
       "url": "https://www.sci.gov.in/view-pdf/?diary_no=664812025&type=j&order_date=2026-12-17&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "order",
+      "title": "JAIDEEPRAJ INFRASTRUCTURE PVT LTD VS. STATE OF MAHARASHTRA - SLP(C) No. 45982/2026 - Diary Number 82381 / 2026 - 30-Dec-2026 (Uploaded On 30-12-2026 12:57:21)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=823812026&type=o&order_date=2026-12-30&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "order",
+      "title": "NAWANG JINGDOL VS. STATE OF HARYANA - SLP(C) No. 45984/2026 - Diary Number 82327 / 2026 - 30-Dec-2026 (Uploaded On 30-12-2026 12:57:16)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=823272026&type=o&order_date=2026-12-30&from=latest_judgements_order",
+      "source": "https://www.sci.gov.in/"
+    },
+    {
+      "type": "order",
+      "title": "VED PRAKASH VS. HUKAM SINGH - SLP(Crl) No. 25334/2026 - Diary Number 82343 / 2026 - 30-Dec-2026 (Uploaded On 30-12-2026 12:57:10)",
+      "url": "https://www.sci.gov.in/view-pdf/?diary_no=823432026&type=o&order_date=2026-12-30&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     },
     {
@@ -585,24 +603,6 @@
       "type": "order",
       "title": "M/S PHULAR CONSTRUCTION COMPANY PVT LTD. VS. STATE OF BIHAR - SLP(C) No. 41286/2026 - Diary Number 68827 / 2026 - 15-Dec-2026 (Uploaded On 22-12-2026 10:17:57)",
       "url": "https://www.sci.gov.in/view-pdf/?diary_no=688272026&type=o&order_date=2026-12-15&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "judgment",
-      "title": "ANJU VS. STATE OF MADHYA PRADESH - Crl.A. No. 6142/2026 - Diary Number 37235 / 2025 - 17-Dec-2026 (Uploaded On 17-12-2026 15:29:14)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=372352025&type=j&order_date=2026-12-17&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "PUNE MUNICIPAL CORP.. THROUGH COMMISSIONER VS. HARAKCHAND MISIRIMAL SOLANKI (DEAD). - C.A. No. 877/2014 - Diary Number 36573 / 2008 - 29-Oct-2026 (Uploaded On 21-12-2026 14:05:39)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=365732008&type=o&order_date=2026-10-29&from=latest_judgements_order",
-      "source": "https://www.sci.gov.in/"
-    },
-    {
-      "type": "order",
-      "title": "RENJITH R VS. STATE OF KERALA - SLP(C) No. 42399/2026 - Diary Number 75337 / 2026 - 18-Dec-2026 (Uploaded On 21-12-2026 13:03:48)",
-      "url": "https://www.sci.gov.in/view-pdf/?diary_no=753372026&type=o&order_date=2026-12-18&from=latest_judgements_order",
       "source": "https://www.sci.gov.in/"
     }
   ]
