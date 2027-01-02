@@ -2041,3 +2041,137 @@ html.dark-mode .ll-toc-list a:hover,
 html.dark-mode .ll-toc-list a.is-active {
   color: var(--gold) !important;
 }
+
+/* ── HOMEPAGE TILE MOTION & CLICK FEEDBACK (INSPIRED BY MOTION.CSS) ── */
+.article-card,
+.learn-card,
+.trust-grid > a,
+.trust-grid > div,
+.social-card,
+.subject-card,
+.finder-tile,
+.filters .filter,
+.quiz-options button,
+.scenario-options button {
+  position: relative;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.2s ease,
+              box-shadow 0.24s ease,
+              background-color 0.2s ease;
+}
+
+.article-card::before,
+.learn-card::before,
+.trust-grid > a::before,
+.social-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(198, 165, 106, 0.14), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+  z-index: 0;
+}
+.article-card:hover::before,
+.learn-card:hover::before,
+.trust-grid > a:hover::before,
+.social-card:hover::before {
+  opacity: 1;
+}
+
+.article-card > *,
+.learn-card > *,
+.trust-grid > a > *,
+.social-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.article-card:hover,
+.learn-card:hover,
+.trust-grid > a:hover,
+.social-card:hover,
+.article-card:focus-within,
+.learn-card:focus-within,
+.trust-grid > a:focus-visible,
+.social-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: var(--gold) !important;
+  box-shadow: 0 14px 32px rgba(16, 31, 53, 0.12);
+}
+
+.article-card:active,
+.learn-card:active,
+.trust-grid > a:active,
+.social-card:active,
+.filters .filter:active,
+.quiz-options button:active,
+.scenario-options button:active {
+  transform: scale(0.985);
+}
+
+/* Moving arrow & icon lift across tiles */
+.article-card .read-link span,
+.trust-grid > a .text-link span,
+.learn-card .button span,
+.social-card .social-icon,
+.learn-card .learn-icon,
+.trust-grid > a b {
+  display: inline-flex;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.24s ease,
+              color 0.24s ease;
+}
+.learn-card .learn-icon,
+.social-card .social-icon {
+  display: grid;
+}
+
+.article-card:hover .read-link span,
+.trust-grid > a:hover .text-link span,
+.learn-card:hover .button span {
+  transform: translateX(4px);
+}
+.learn-card:hover .learn-icon,
+.social-card:hover .social-icon {
+  transform: translateY(-2px) scale(1.07);
+}
+.learn-card:hover .learn-icon {
+  background: var(--navy);
+  color: var(--gold);
+}
+.trust-grid > a:hover b {
+  transform: scale(1.08);
+  color: var(--navy);
+}
+html.dark-mode .trust-grid > a:hover b {
+  color: var(--gold) !important;
+}
+html.dark-mode .learn-card:hover .learn-icon {
+  background: var(--gold) !important;
+  color: #101f35 !important;
+}
+
+/* Staggered tile reveal & spring pop on click/switch */
+@keyframes llTileReveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes llTilePop {
+  0% { transform: scale(1); }
+  40% { transform: scale(0.975); }
+  75% { transform: scale(1.015); }
+  100% { transform: scale(1); }
+}
+.ll-tile-stagger {
+  animation: llTileReveal 0.36s cubic-bezier(0.18, 0.68, 0.35, 1) calc(var(--ss-index, 0) * 55ms) backwards;
+}
+.ll-tile-pop {
+  animation: llTilePop 0.28s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ll-tile-stagger, .ll-tile-pop { animation: none !important; }
+  .article-card:hover, .learn-card:hover, .trust-grid > a:hover, .social-card:hover { transform: none !important; }
+}

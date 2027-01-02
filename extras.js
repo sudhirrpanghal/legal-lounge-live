@@ -669,4 +669,39 @@
         });
       }
     }
+
+    // 4. Interactive Tile Motion, Pointer Glow & Click-Switch Spring Feedback
+    if (!reduceMotion) {
+      var interactiveTiles = document.querySelectorAll(
+        '.article-card, .learn-card, .trust-grid > a, .social-card, .subject-card, .finder-tile'
+      );
+      interactiveTiles.forEach(function (tile, idx) {
+        tile.style.setProperty('--ss-index', idx % 3);
+        tile.addEventListener('pointermove', function (e) {
+          var rect = tile.getBoundingClientRect();
+          tile.style.setProperty('--mx', Math.round(e.clientX - rect.left) + 'px');
+          tile.style.setProperty('--my', Math.round(e.clientY - rect.top) + 'px');
+        });
+      });
+
+      document.addEventListener('click', function (e) {
+        var target = e.target.closest(
+          '.article-card, .learn-card, .trust-grid > a, .social-card, .subject-card, .finder-tile, .filters .filter, .quiz-options button, .scenario-options button'
+        );
+        if (!target) return;
+        target.classList.remove('ll-tile-pop');
+        void target.offsetWidth;
+        target.classList.add('ll-tile-pop');
+
+        if (target.matches('.filters .filter')) {
+          var visible = Array.prototype.slice.call(document.querySelectorAll('#articleGrid .article-card:not([hidden])'));
+          visible.forEach(function (card, idx) {
+            card.style.setProperty('--ss-index', idx % 3);
+            card.classList.remove('ll-tile-stagger');
+            void card.offsetWidth;
+            card.classList.add('ll-tile-stagger');
+          });
+        }
+      });
+    }
   })();
